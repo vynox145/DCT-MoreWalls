@@ -1,0 +1,16 @@
+newmtl MW_Tile
+Kd 0.800000 0.830000 0.840000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Grout
+Kd 0.330000 0.360000 0.380000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

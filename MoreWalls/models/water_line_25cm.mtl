@@ -1,0 +1,56 @@
+newmtl MW_Drywall
+Kd 0.720000 0.770000 0.780000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Frame
+Kd 0.160000 0.220000 0.260000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Dark
+Kd 0.030000 0.036000 0.045000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Steel
+Kd 0.300000 0.330000 0.360000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_AccWater
+Kd 0.030000 0.550000 0.750000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Tex_water_sout
+Kd 0.500000 0.500000 0.500000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Tex_water_sin
+Kd 0.500000 0.500000 0.500000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

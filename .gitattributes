@@ -4,3 +4,4 @@
 *.obj text eol=lf
 *.mtl text eol=lf
 *.lua text eol=lf
+*.json text eol=lf

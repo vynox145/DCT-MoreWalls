@@ -1,0 +1,16 @@
+newmtl MW_Dark
+Kd 0.030000 0.036000 0.045000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_SmartGlass
+Kd 0.550000 0.720000 0.800000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 0.3
+illum 2
+

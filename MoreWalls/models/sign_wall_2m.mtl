@@ -1,0 +1,24 @@
+newmtl MW_Drywall
+Kd 0.720000 0.770000 0.780000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Frame
+Kd 0.160000 0.220000 0.260000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Tex_sign1
+Kd 0.500000 0.500000 0.500000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

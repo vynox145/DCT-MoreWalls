@@ -5,13 +5,30 @@
       "base": "Wall2m",
       "name": {
         "en": "Window wall 2 m",
-        "de": "Fensterwand 2 m"
+        "de": "Fensterwand 2 m",
+        "fr": "Mur à fenêtre 2 m",
+        "es": "Pared con ventana 2 m",
+        "it": "Parete con finestra 2 m",
+        "pt": "Parede com janela 2 m",
+        "pl": "Ściana z oknem 2 m",
+        "ru": "Стена с окном 2 м",
+        "tr": "Pencereli duvar 2 m",
+        "zh": "带窗墙 2 米",
+        "ja": "窓付き壁 2 m"
       },
       "description": {
-        "en": "A 2 metre wall with a blue glass window.",
-        "de": "Eine 2 Meter breite Wand mit blauem Glasfenster."
+        "en": "Wall with a see-through window.",
+        "de": "Wand mit durchsichtigem Fenster.",
+        "fr": "Mur avec une fenêtre transparente.",
+        "es": "Pared con una ventana transparente.",
+        "it": "Parete con una finestra trasparente.",
+        "pt": "Parede com uma janela transparente.",
+        "pl": "Ściana z przezroczystym oknem.",
+        "ru": "Стена с прозрачным окном.",
+        "tr": "Saydam pencereli duvar.",
+        "zh": "带透明窗户的墙。",
+        "ja": "透明な窓が付いた壁。"
       },
-      "category_of": "Wall2m",
       "price": 260,
       "refund": 0.75,
       "unlock_level": 2,
@@ -19,20 +36,38 @@
       "model": {
         "file": "models/window_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallDoor2m",
-      "base": "Wall2m",
+      "base": "Doorway",
       "name": {
         "en": "Door wall 2 m",
-        "de": "Türwand 2 m"
+        "de": "Türwand 2 m",
+        "fr": "Mur à porte 2 m",
+        "es": "Pared con puerta 2 m",
+        "it": "Parete con porta 2 m",
+        "pt": "Parede com porta 2 m",
+        "pl": "Ściana z drzwiami 2 m",
+        "ru": "Стена с проёмом 2 м",
+        "tr": "Kapılı duvar 2 m",
+        "zh": "带门洞墙 2 米",
+        "ja": "出入口付き壁 2 m"
       },
       "description": {
-        "en": "A 2 metre wall with a 1 metre doorway.",
-        "de": "Eine 2 Meter breite Wand mit einer 1 Meter breiten Türöffnung."
+        "en": "Wall with a doorway you can walk through.",
+        "de": "Wand mit einer begehbaren Türöffnung.",
+        "fr": "Mur avec une ouverture à franchir.",
+        "es": "Pared con un hueco para pasar.",
+        "it": "Parete con un passaggio percorribile.",
+        "pt": "Parede com um vão para passar.",
+        "pl": "Ściana z przejściem.",
+        "ru": "Стена с проходом.",
+        "tr": "İçinden geçilebilen açıklığı olan duvar.",
+        "zh": "带可通行门洞的墙。",
+        "ja": "通り抜けられる出入口付きの壁。"
       },
-      "category_of": "Wall2m",
       "price": 320,
       "refund": 0.75,
       "unlock_level": 2,
@@ -40,20 +75,39 @@
       "model": {
         "file": "models/door_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls",
+      "footprint": "model"
     },
     {
       "id": "MoreWallGlass2m",
       "base": "GlassPartition",
       "name": {
         "en": "Glass partition 1 m",
-        "de": "Glastrennwand 1 m"
+        "de": "Glastrennwand 1 m",
+        "fr": "Cloison vitrée 1 m",
+        "es": "Mampara de cristal 1 m",
+        "it": "Divisorio in vetro 1 m",
+        "pt": "Divisória de vidro 1 m",
+        "pl": "Szklana ścianka 1 m",
+        "ru": "Стеклянная перегородка 1 м",
+        "tr": "Cam bölme 1 m",
+        "zh": "玻璃隔断 1 米",
+        "ja": "ガラスパーティション 1 m"
       },
       "description": {
-        "en": "A 1 metre glass partition for offices and server rooms.",
-        "de": "Eine 1 Meter breite Glaswand für Büros und Serverräume."
+        "en": "See-through glass for offices and server rooms.",
+        "de": "Durchsichtiges Glas für Büros und Serverräume.",
+        "fr": "Verre transparent pour bureaux et salles serveur.",
+        "es": "Cristal transparente para oficinas y salas de servidores.",
+        "it": "Vetro trasparente per uffici e sale server.",
+        "pt": "Vidro transparente para escritórios e salas de servidores.",
+        "pl": "Przezroczyste szkło do biur i serwerowni.",
+        "ru": "Прозрачное стекло для офисов и серверных.",
+        "tr": "Ofisler ve sunucu odaları için saydam cam.",
+        "zh": "适用于办公室和机房的透明玻璃。",
+        "ja": "オフィスやサーバールーム向けの透明なガラス。"
       },
-      "category_of": "Wall2m",
       "price": 380,
       "refund": 0.75,
       "unlock_level": 3,
@@ -61,20 +115,38 @@
       "model": {
         "file": "models/glass_wall_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallWindow1m",
       "base": "Wall1m",
       "name": {
         "en": "Window wall 1 m",
-        "de": "Fensterwand 1 m"
+        "de": "Fensterwand 1 m",
+        "fr": "Mur à fenêtre 1 m",
+        "es": "Pared con ventana 1 m",
+        "it": "Parete con finestra 1 m",
+        "pt": "Parede com janela 1 m",
+        "pl": "Ściana z oknem 1 m",
+        "ru": "Стена с окном 1 м",
+        "tr": "Pencereli duvar 1 m",
+        "zh": "带窗墙 1 米",
+        "ja": "窓付き壁 1 m"
       },
       "description": {
-        "en": "A narrow 1 metre wall with a blue glass window.",
-        "de": "Eine schmale 1 Meter breite Wand mit blauem Glasfenster."
+        "en": "Wall with a see-through window.",
+        "de": "Wand mit durchsichtigem Fenster.",
+        "fr": "Mur avec une fenêtre transparente.",
+        "es": "Pared con una ventana transparente.",
+        "it": "Parete con una finestra trasparente.",
+        "pt": "Parede com uma janela transparente.",
+        "pl": "Ściana z przezroczystym oknem.",
+        "ru": "Стена с прозрачным окном.",
+        "tr": "Saydam pencereli duvar.",
+        "zh": "带透明窗户的墙。",
+        "ja": "透明な窓が付いた壁。"
       },
-      "category_of": "Wall2m",
       "price": 180,
       "refund": 0.75,
       "unlock_level": 2,
@@ -82,20 +154,38 @@
       "model": {
         "file": "models/window_wall_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallDoor1m",
       "base": "Doorway",
       "name": {
         "en": "Wide doorway",
-        "de": "Breite Türöffnung"
+        "de": "Breite Türöffnung",
+        "fr": "Large passage",
+        "es": "Paso ancho",
+        "it": "Passaggio largo",
+        "pt": "Passagem larga",
+        "pl": "Szerokie przejście",
+        "ru": "Широкий проём",
+        "tr": "Geniş geçit",
+        "zh": "宽门洞",
+        "ja": "広い出入口"
       },
       "description": {
-        "en": "A wide door opening for hallways and equipment areas.",
-        "de": "Eine breite Türöffnung für Flure und Gerätebereiche."
+        "en": "Opening for hallways and equipment areas.",
+        "de": "Öffnung für Flure und Gerätebereiche.",
+        "fr": "Ouverture pour couloirs et zones techniques.",
+        "es": "Hueco para pasillos y zonas de equipos.",
+        "it": "Apertura per corridoi e aree tecniche.",
+        "pt": "Vão para corredores e áreas de equipamentos.",
+        "pl": "Otwór do korytarzy i stref sprzętu.",
+        "ru": "Проём для коридоров и зон с оборудованием.",
+        "tr": "Koridorlar ve ekipman alanları için açıklık.",
+        "zh": "适用于走廊和设备区的门洞。",
+        "ja": "廊下や機器エリア向けの開口部。"
       },
-      "category_of": "Wall2m",
       "price": 240,
       "refund": 0.75,
       "unlock_level": 2,
@@ -103,20 +193,38 @@
       "model": {
         "file": "models/doorway_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWall50cm",
       "base": "Wall50cm",
       "name": {
         "en": "Window divider 50 cm",
-        "de": "Fensterteiler 50 cm"
+        "de": "Fensterteiler 50 cm",
+        "fr": "Élément à fenêtre 50 cm",
+        "es": "Módulo con ventana 50 cm",
+        "it": "Modulo con finestra 50 cm",
+        "pt": "Módulo com janela 50 cm",
+        "pl": "Segment z oknem 50 cm",
+        "ru": "Секция с окном 50 см",
+        "tr": "Pencereli ara parça 50 cm",
+        "zh": "窗户隔条 50 厘米",
+        "ja": "窓付き仕切り 50 cm"
       },
       "description": {
-        "en": "A 50 centimetre wall divider with a glass window.",
-        "de": "Ein 50 Zentimeter breiter Wandteiler mit Glasfenster."
+        "en": "Narrow piece with a window for small gaps.",
+        "de": "Schmales Stück mit Fenster für kleine Lücken.",
+        "fr": "Élément étroit à fenêtre pour petits espaces.",
+        "es": "Pieza estrecha con ventana para huecos pequeños.",
+        "it": "Elemento stretto con finestra per piccoli spazi.",
+        "pt": "Peça estreita com janela para vãos pequenos.",
+        "pl": "Wąski element z oknem do małych luk.",
+        "ru": "Узкая секция с окном для небольших промежутков.",
+        "tr": "Küçük boşluklar için pencereli dar parça.",
+        "zh": "用于填补小缝隙的带窗窄墙。",
+        "ja": "狭い隙間用の窓付きの細い壁。"
       },
-      "category_of": "Wall2m",
       "price": 140,
       "refund": 0.75,
       "unlock_level": 2,
@@ -124,20 +232,38 @@
       "model": {
         "file": "models/window_wall_50cm.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWall25cm",
       "base": "Wall25cm",
       "name": {
         "en": "Window divider 25 cm",
-        "de": "Fensterteiler 25 cm"
+        "de": "Fensterteiler 25 cm",
+        "fr": "Élément à fenêtre 25 cm",
+        "es": "Módulo con ventana 25 cm",
+        "it": "Modulo con finestra 25 cm",
+        "pt": "Módulo com janela 25 cm",
+        "pl": "Segment z oknem 25 cm",
+        "ru": "Секция с окном 25 см",
+        "tr": "Pencereli ara parça 25 cm",
+        "zh": "窗户隔条 25 厘米",
+        "ja": "窓付き仕切り 25 cm"
       },
       "description": {
-        "en": "A 25 centimetre wall divider for narrow openings.",
-        "de": "Ein 25 Zentimeter breiter Wandteiler für schmale Öffnungen."
+        "en": "Narrow piece with a window for small gaps.",
+        "de": "Schmales Stück mit Fenster für kleine Lücken.",
+        "fr": "Élément étroit à fenêtre pour petits espaces.",
+        "es": "Pieza estrecha con ventana para huecos pequeños.",
+        "it": "Elemento stretto con finestra per piccoli spazi.",
+        "pt": "Peça estreita com janela para vãos pequenos.",
+        "pl": "Wąski element z oknem do małych luk.",
+        "ru": "Узкая секция с окном для небольших промежутков.",
+        "tr": "Küçük boşluklar için pencereli dar parça.",
+        "zh": "用于填补小缝隙的带窗窄墙。",
+        "ja": "狭い隙間用の窓付きの細い壁。"
       },
-      "category_of": "Wall2m",
       "price": 90,
       "refund": 0.75,
       "unlock_level": 2,
@@ -145,20 +271,38 @@
       "model": {
         "file": "models/window_wall_25cm.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallPost",
       "base": "HalfWallPost",
       "name": {
         "en": "Glass wall post",
-        "de": "Glaswandpfosten"
+        "de": "Glaswandpfosten",
+        "fr": "Poteau pour cloison vitrée",
+        "es": "Poste para mampara",
+        "it": "Montante per vetrata",
+        "pt": "Poste para divisória",
+        "pl": "Słupek do szklanej ścianki",
+        "ru": "Столб для стеклянной стены",
+        "tr": "Cam duvar direği",
+        "zh": "玻璃墙立柱",
+        "ja": "ガラス壁の柱"
       },
       "description": {
-        "en": "A reinforced wall post for joining wall and glass sections.",
-        "de": "Ein verstärkter Wandpfosten zum Verbinden von Wand- und Glasabschnitten."
+        "en": "Low post for joining wall and glass sections.",
+        "de": "Niedriger Pfosten zum Verbinden von Wand und Glas.",
+        "fr": "Poteau bas pour relier mur et verre.",
+        "es": "Poste bajo para unir pared y cristal.",
+        "it": "Montante basso per unire parete e vetro.",
+        "pt": "Poste baixo para unir parede e vidro.",
+        "pl": "Niski słupek łączący ścianę i szkło.",
+        "ru": "Низкий столб для соединения стены и стекла.",
+        "tr": "Duvar ve camı birleştiren alçak direk.",
+        "zh": "连接墙体与玻璃的矮柱。",
+        "ja": "壁とガラスをつなぐ低い柱。"
       },
-      "category_of": "Wall2m",
       "price": 110,
       "refund": 0.75,
       "unlock_level": 2,
@@ -166,20 +310,38 @@
       "model": {
         "file": "models/glass_wall_post.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreGlassPartition25cm",
       "base": "GlassPartition25cm",
       "name": {
         "en": "Glass partition 25 cm",
-        "de": "Glastrennwand 25 cm"
+        "de": "Glastrennwand 25 cm",
+        "fr": "Cloison vitrée 25 cm",
+        "es": "Mampara de cristal 25 cm",
+        "it": "Divisorio in vetro 25 cm",
+        "pt": "Divisória de vidro 25 cm",
+        "pl": "Szklana ścianka 25 cm",
+        "ru": "Стеклянная перегородка 25 см",
+        "tr": "Cam bölme 25 cm",
+        "zh": "玻璃隔断 25 厘米",
+        "ja": "ガラスパーティション 25 cm"
       },
       "description": {
-        "en": "A 25 centimetre glass partition for compact offices.",
-        "de": "Eine 25 Zentimeter breite Glastrennwand für kompakte Büros."
+        "en": "See-through glass for offices and server rooms.",
+        "de": "Durchsichtiges Glas für Büros und Serverräume.",
+        "fr": "Verre transparent pour bureaux et salles serveur.",
+        "es": "Cristal transparente para oficinas y salas de servidores.",
+        "it": "Vetro trasparente per uffici e sale server.",
+        "pt": "Vidro transparente para escritórios e salas de servidores.",
+        "pl": "Przezroczyste szkło do biur i serwerowni.",
+        "ru": "Прозрачное стекло для офисов и серверных.",
+        "tr": "Ofisler ve sunucu odaları için saydam cam.",
+        "zh": "适用于办公室和机房的透明玻璃。",
+        "ja": "オフィスやサーバールーム向けの透明なガラス。"
       },
-      "category_of": "Wall2m",
       "price": 180,
       "refund": 0.75,
       "unlock_level": 3,
@@ -187,20 +349,38 @@
       "model": {
         "file": "models/glass_partition_25cm.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallPanorama2m",
       "base": "Wall2m",
       "name": {
         "en": "Panorama glass wall 2 m",
-        "de": "Panorama-Glaswand 2 m"
+        "de": "Panorama-Glaswand 2 m",
+        "fr": "Mur vitré panoramique 2 m",
+        "es": "Pared de cristal panorámica 2 m",
+        "it": "Vetrata panoramica 2 m",
+        "pt": "Parede de vidro panorâmica 2 m",
+        "pl": "Panoramiczna ściana szklana 2 m",
+        "ru": "Панорамная стеклянная стена 2 м",
+        "tr": "Panoramik cam duvar 2 m",
+        "zh": "全景玻璃墙 2 米",
+        "ja": "パノラマガラス壁 2 m"
       },
       "description": {
-        "en": "A 2 metre wall with floor-to-ceiling glass.",
-        "de": "Eine 2 Meter breite Wand mit Glas vom Boden bis zur Decke."
+        "en": "Glass from floor to ceiling.",
+        "de": "Glas vom Boden bis zur Decke.",
+        "fr": "Verre du sol au plafond.",
+        "es": "Cristal del suelo al techo.",
+        "it": "Vetro dal pavimento al soffitto.",
+        "pt": "Vidro do chão ao teto.",
+        "pl": "Szkło od podłogi do sufitu.",
+        "ru": "Стекло от пола до потолка.",
+        "tr": "Yerden tavana cam.",
+        "zh": "从地板到天花板的玻璃。",
+        "ja": "床から天井までのガラス。"
       },
-      "category_of": "Wall2m",
       "price": 420,
       "refund": 0.75,
       "unlock_level": 3,
@@ -208,20 +388,38 @@
       "model": {
         "file": "models/panorama_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallLoft2m",
       "base": "Wall2m",
       "name": {
         "en": "Loft window wall 2 m",
-        "de": "Loft-Fensterwand 2 m"
+        "de": "Loft-Fensterwand 2 m",
+        "fr": "Verrière d'atelier 2 m",
+        "es": "Ventanal industrial 2 m",
+        "it": "Vetrata industriale 2 m",
+        "pt": "Janela industrial 2 m",
+        "pl": "Ściana loftowa ze szkła 2 m",
+        "ru": "Стеклянная стена лофт 2 м",
+        "tr": "Loft cam duvar 2 m",
+        "zh": "工业风玻璃墙 2 米",
+        "ja": "ロフト風ガラス壁 2 m"
       },
       "description": {
-        "en": "A 2 metre industrial glass wall with black steel bars.",
-        "de": "Eine 2 Meter breite Industrie-Glaswand mit schwarzen Stahlsprossen."
+        "en": "Industrial glass with black steel bars.",
+        "de": "Industrieglas mit schwarzen Stahlsprossen.",
+        "fr": "Verre industriel à barres d'acier noir.",
+        "es": "Cristal industrial con barras de acero negro.",
+        "it": "Vetro industriale con listelli in acciaio nero.",
+        "pt": "Vidro industrial com barras de aço preto.",
+        "pl": "Industrialne szkło z czarnymi stalowymi szprosami.",
+        "ru": "Индустриальное стекло с чёрными стальными перемычками.",
+        "tr": "Siyah çelik çıtalı endüstriyel cam.",
+        "zh": "带黑色钢条的工业风玻璃。",
+        "ja": "黒い鉄枠の工業風ガラス。"
       },
-      "category_of": "Wall2m",
       "price": 460,
       "refund": 0.75,
       "unlock_level": 3,
@@ -229,20 +427,38 @@
       "model": {
         "file": "models/loft_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallLoft1m",
       "base": "Wall1m",
       "name": {
         "en": "Loft window wall 1 m",
-        "de": "Loft-Fensterwand 1 m"
+        "de": "Loft-Fensterwand 1 m",
+        "fr": "Verrière d'atelier 1 m",
+        "es": "Ventanal industrial 1 m",
+        "it": "Vetrata industriale 1 m",
+        "pt": "Janela industrial 1 m",
+        "pl": "Ściana loftowa ze szkła 1 m",
+        "ru": "Стеклянная стена лофт 1 м",
+        "tr": "Loft cam duvar 1 m",
+        "zh": "工业风玻璃墙 1 米",
+        "ja": "ロフト風ガラス壁 1 m"
       },
       "description": {
-        "en": "A 1 metre industrial glass wall with black steel bars.",
-        "de": "Eine 1 Meter breite Industrie-Glaswand mit schwarzen Stahlsprossen."
+        "en": "Industrial glass with black steel bars.",
+        "de": "Industrieglas mit schwarzen Stahlsprossen.",
+        "fr": "Verre industriel à barres d'acier noir.",
+        "es": "Cristal industrial con barras de acero negro.",
+        "it": "Vetro industriale con listelli in acciaio nero.",
+        "pt": "Vidro industrial com barras de aço preto.",
+        "pl": "Industrialne szkło z czarnymi stalowymi szprosami.",
+        "ru": "Индустриальное стекло с чёрными стальными перемычками.",
+        "tr": "Siyah çelik çıtalı endüstriyel cam.",
+        "zh": "带黑色钢条的工业风玻璃。",
+        "ja": "黒い鉄枠の工業風ガラス。"
       },
-      "category_of": "Wall2m",
       "price": 250,
       "refund": 0.75,
       "unlock_level": 3,
@@ -250,20 +466,38 @@
       "model": {
         "file": "models/loft_wall_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallRibbon2m",
       "base": "Wall2m",
       "name": {
         "en": "High window wall 2 m",
-        "de": "Oberlichtwand 2 m"
+        "de": "Oberlichtwand 2 m",
+        "fr": "Mur à fenêtre haute 2 m",
+        "es": "Pared con ventana alta 2 m",
+        "it": "Parete con finestra alta 2 m",
+        "pt": "Parede com janela alta 2 m",
+        "pl": "Ściana z górnym oknem 2 m",
+        "ru": "Стена с верхним окном 2 м",
+        "tr": "Üst pencereli duvar 2 m",
+        "zh": "高窗墙 2 米",
+        "ja": "高窓付き壁 2 m"
       },
       "description": {
-        "en": "A 2 metre wall with a window strip above eye level.",
-        "de": "Eine 2 Meter breite Wand mit einem Fensterband im oberen Bereich."
+        "en": "Window strip above eye level.",
+        "de": "Fensterband über Augenhöhe.",
+        "fr": "Bande vitrée au-dessus des yeux.",
+        "es": "Franja de ventana sobre la altura de los ojos.",
+        "it": "Fascia vetrata sopra l'altura degli occhi.",
+        "pt": "Faixa de janela acima dos olhos.",
+        "pl": "Pas okien powyżej linii wzroku.",
+        "ru": "Полоса окна выше уровня глаз.",
+        "tr": "Göz hizasının üstünde pencere şeridi.",
+        "zh": "高于视线的条形窗。",
+        "ja": "目線より高い帯状の窓。"
       },
-      "category_of": "Wall2m",
       "price": 280,
       "refund": 0.75,
       "unlock_level": 2,
@@ -271,20 +505,38 @@
       "model": {
         "file": "models/ribbon_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallConcrete2m",
       "base": "Wall2m",
       "name": {
         "en": "Concrete wall 2 m",
-        "de": "Betonwand 2 m"
+        "de": "Betonwand 2 m",
+        "fr": "Mur en béton 2 m",
+        "es": "Pared de hormigón 2 m",
+        "it": "Parete in cemento 2 m",
+        "pt": "Parede de concreto 2 m",
+        "pl": "Ściana betonowa 2 m",
+        "ru": "Бетонная стена 2 м",
+        "tr": "Beton duvar 2 m",
+        "zh": "混凝土墙 2 米",
+        "ja": "コンクリート壁 2 m"
       },
       "description": {
-        "en": "A 2 metre exposed concrete wall with formwork joints.",
-        "de": "Eine 2 Meter breite Sichtbetonwand mit Schalungsfugen."
+        "en": "Exposed concrete with formwork joints.",
+        "de": "Sichtbeton mit Schalungsfugen.",
+        "fr": "Béton brut avec joints de coffrage.",
+        "es": "Hormigón visto con juntas de encofrado.",
+        "it": "Cemento a vista con giunti di cassero.",
+        "pt": "Concreto aparente com juntas de fôrma.",
+        "pl": "Beton architektoniczny ze spoinami.",
+        "ru": "Открытый бетон со швами опалубки.",
+        "tr": "Kalıp derzli brüt beton.",
+        "zh": "带模板接缝的清水混凝土。",
+        "ja": "型枠目地のある打ち放しコンクリート。"
       },
-      "category_of": "Wall2m",
       "price": 240,
       "refund": 0.75,
       "unlock_level": 2,
@@ -292,20 +544,38 @@
       "model": {
         "file": "models/concrete_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallConcrete1m",
       "base": "Wall1m",
       "name": {
         "en": "Concrete wall 1 m",
-        "de": "Betonwand 1 m"
+        "de": "Betonwand 1 m",
+        "fr": "Mur en béton 1 m",
+        "es": "Pared de hormigón 1 m",
+        "it": "Parete in cemento 1 m",
+        "pt": "Parede de concreto 1 m",
+        "pl": "Ściana betonowa 1 m",
+        "ru": "Бетонная стена 1 м",
+        "tr": "Beton duvar 1 m",
+        "zh": "混凝土墙 1 米",
+        "ja": "コンクリート壁 1 m"
       },
       "description": {
-        "en": "A 1 metre exposed concrete wall with formwork joints.",
-        "de": "Eine 1 Meter breite Sichtbetonwand mit Schalungsfugen."
+        "en": "Exposed concrete with formwork joints.",
+        "de": "Sichtbeton mit Schalungsfugen.",
+        "fr": "Béton brut avec joints de coffrage.",
+        "es": "Hormigón visto con juntas de encofrado.",
+        "it": "Cemento a vista con giunti di cassero.",
+        "pt": "Concreto aparente com juntas de fôrma.",
+        "pl": "Beton architektoniczny ze spoinami.",
+        "ru": "Открытый бетон со швами опалубки.",
+        "tr": "Kalıp derzli brüt beton.",
+        "zh": "带模板接缝的清水混凝土。",
+        "ja": "型枠目地のある打ち放しコンクリート。"
       },
-      "category_of": "Wall2m",
       "price": 130,
       "refund": 0.75,
       "unlock_level": 2,
@@ -313,20 +583,38 @@
       "model": {
         "file": "models/concrete_wall_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallServer2m",
       "base": "Wall2m",
       "name": {
         "en": "Server room wall 2 m",
-        "de": "Serverraumwand 2 m"
+        "de": "Serverraumwand 2 m",
+        "fr": "Mur de salle serveur 2 m",
+        "es": "Pared de sala de servidores 2 m",
+        "it": "Parete da sala server 2 m",
+        "pt": "Parede da sala de servidores 2 m",
+        "pl": "Ściana serwerowni 2 m",
+        "ru": "Стена серверной 2 м",
+        "tr": "Sunucu odası duvarı 2 m",
+        "zh": "机房墙 2 米",
+        "ja": "サーバールームの壁 2 m"
       },
       "description": {
-        "en": "A dark 2 metre panel wall with a blue light strip.",
-        "de": "Eine dunkle, 2 Meter breite Paneelwand mit blauem Lichtstreifen."
+        "en": "Dark panels with a light strip.",
+        "de": "Dunkle Paneele mit Lichtstreifen.",
+        "fr": "Panneaux sombres avec bande lumineuse.",
+        "es": "Paneles oscuros con tira de luz.",
+        "it": "Pannelli scuri con striscia luminosa.",
+        "pt": "Painéis escuros com faixa de luz.",
+        "pl": "Ciemne panele z paskiem świetlnym.",
+        "ru": "Тёмные панели со световой полосой.",
+        "tr": "Işık şeritli koyu paneller.",
+        "zh": "带灯带的深色面板。",
+        "ja": "ライトストリップ付きの暗いパネル。"
       },
-      "category_of": "Wall2m",
       "price": 380,
       "refund": 0.75,
       "unlock_level": 3,
@@ -334,20 +622,38 @@
       "model": {
         "file": "models/server_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallServer1m",
       "base": "Wall1m",
       "name": {
         "en": "Server room wall 1 m",
-        "de": "Serverraumwand 1 m"
+        "de": "Serverraumwand 1 m",
+        "fr": "Mur de salle serveur 1 m",
+        "es": "Pared de sala de servidores 1 m",
+        "it": "Parete da sala server 1 m",
+        "pt": "Parede da sala de servidores 1 m",
+        "pl": "Ściana serwerowni 1 m",
+        "ru": "Стена серверной 1 м",
+        "tr": "Sunucu odası duvarı 1 m",
+        "zh": "机房墙 1 米",
+        "ja": "サーバールームの壁 1 m"
       },
       "description": {
-        "en": "A dark 1 metre panel wall with a blue light strip.",
-        "de": "Eine dunkle, 1 Meter breite Paneelwand mit blauem Lichtstreifen."
+        "en": "Dark panels with a light strip.",
+        "de": "Dunkle Paneele mit Lichtstreifen.",
+        "fr": "Panneaux sombres avec bande lumineuse.",
+        "es": "Paneles oscuros con tira de luz.",
+        "it": "Pannelli scuri con striscia luminosa.",
+        "pt": "Painéis escuros com faixa de luz.",
+        "pl": "Ciemne panele z paskiem świetlnym.",
+        "ru": "Тёмные панели со световой полосой.",
+        "tr": "Işık şeritli koyu paneller.",
+        "zh": "带灯带的深色面板。",
+        "ja": "ライトストリップ付きの暗いパネル。"
       },
-      "category_of": "Wall2m",
       "price": 210,
       "refund": 0.75,
       "unlock_level": 3,
@@ -355,20 +661,38 @@
       "model": {
         "file": "models/server_wall_1m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallVent2m",
       "base": "Wall2m",
       "name": {
-        "en": "Ventilation wall 2 m",
-        "de": "Lüftungswand 2 m"
+        "en": "Grille wall 2 m (decoration)",
+        "de": "Gitterwand 2 m (Deko)",
+        "fr": "Mur à grille 2 m (déco)",
+        "es": "Pared con rejilla 2 m (decoración)",
+        "it": "Parete con griglia 2 m (decorativa)",
+        "pt": "Parede com grade 2 m (decoração)",
+        "pl": "Ściana z kratką 2 m (dekoracja)",
+        "ru": "Стена с решёткой 2 м (декор)",
+        "tr": "Izgaralı duvar 2 m (dekor)",
+        "zh": "格栅墙 2 米（装饰）",
+        "ja": "グリル壁 2 m（装飾）"
       },
       "description": {
-        "en": "A 2 metre wall with two ventilation grilles. Looks only, it does not cool.",
-        "de": "Eine 2 Meter breite Wand mit zwei Lüftungsgittern. Nur Optik, sie kühlt nicht."
+        "en": "Decoration only, no connections. For real air ducts take the ventilation wall.",
+        "de": "Nur Deko, ohne Anschlüsse. Für echte Luftkanäle nimm die Lüftungswand.",
+        "fr": "Décoration, sans raccord. Pour de vraies gaines, prends le mur de ventilation.",
+        "es": "Solo decoración, sin conexiones. Para conductos reales usa la pared de ventilación.",
+        "it": "Solo decorazione, senza attacchi. Per i condotti veri usa la parete di ventilazione.",
+        "pt": "Só decoração, sem conexões. Para dutos de verdade use a parede de ventilação.",
+        "pl": "Tylko dekoracja, bez przyłączy. Do kanałów powietrza służy ściana wentylacyjna.",
+        "ru": "Только декор, без подключений. Для воздуховодов возьмите стену с вентиляцией.",
+        "tr": "Yalnızca dekor, bağlantısı yok. Gerçek hava kanalı için havalandırma duvarını kullan.",
+        "zh": "仅作装饰，没有接口。需要风管请使用通风墙。",
+        "ja": "装飾専用で接続口はありません。ダクトには換気壁を使ってください。"
       },
-      "category_of": "Wall2m",
       "price": 300,
       "refund": 0.75,
       "unlock_level": 2,
@@ -376,20 +700,38 @@
       "model": {
         "file": "models/vent_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallHazard2m",
       "base": "Wall2m",
       "name": {
         "en": "Hazard wall 2 m",
-        "de": "Warnstreifenwand 2 m"
+        "de": "Warnstreifenwand 2 m",
+        "fr": "Mur à bandes de danger 2 m",
+        "es": "Pared con franjas de aviso 2 m",
+        "it": "Parete con strisce di pericolo 2 m",
+        "pt": "Parede com faixas de alerta 2 m",
+        "pl": "Ściana z pasami ostrzegawczymi 2 m",
+        "ru": "Стена с сигнальной полосой 2 м",
+        "tr": "Uyarı şeritli duvar 2 m",
+        "zh": "警示条纹墙 2 米",
+        "ja": "警告ストライプの壁 2 m"
       },
       "description": {
-        "en": "A 2 metre steel wall with a yellow and black warning band.",
-        "de": "Eine 2 Meter breite Stahlwand mit gelb-schwarzem Warnband."
+        "en": "Steel with a yellow and black warning band.",
+        "de": "Stahl mit gelb-schwarzem Warnband.",
+        "fr": "Acier avec bande d'avertissement jaune et noire.",
+        "es": "Acero con franja de aviso amarilla y negra.",
+        "it": "Acciaio con fascia di pericolo gialla e nera.",
+        "pt": "Aço com faixa de alerta amarela e preta.",
+        "pl": "Stal z żółto-czarnym pasem ostrzegawczym.",
+        "ru": "Сталь с жёлто-чёрной предупреждающей полосой.",
+        "tr": "Sarı-siyah uyarı bantlı çelik.",
+        "zh": "带黄黑警示带的钢墙。",
+        "ja": "黄色と黒の警告帯が付いた鋼鉄の壁。"
       },
-      "category_of": "Wall2m",
       "price": 260,
       "refund": 0.75,
       "unlock_level": 2,
@@ -397,26 +739,2099 @@
       "model": {
         "file": "models/hazard_wall_2m.obj",
         "up": "z"
-      }
+      },
+      "category": "More Walls"
     },
     {
       "id": "MoreWallDarkDoor1m",
       "base": "Doorway",
       "name": {
         "en": "Server room doorway",
-        "de": "Serverraum-Durchgang"
+        "de": "Serverraum-Durchgang",
+        "fr": "Passage de salle serveur",
+        "es": "Paso de sala de servidores",
+        "it": "Passaggio della sala server",
+        "pt": "Passagem da sala de servidores",
+        "pl": "Przejście do serwerowni",
+        "ru": "Проход в серверную",
+        "tr": "Sunucu odası geçidi",
+        "zh": "机房门洞",
+        "ja": "サーバールームの出入口"
       },
       "description": {
-        "en": "A dark doorway framed by a blue light strip.",
-        "de": "Ein dunkler Durchgang mit blauem Lichtrahmen."
+        "en": "Dark doorway framed by a light strip.",
+        "de": "Dunkler Durchgang mit Lichtrahmen.",
+        "fr": "Passage sombre encadré de lumière.",
+        "es": "Paso oscuro con marco de luz.",
+        "it": "Passaggio scuro con cornice luminosa.",
+        "pt": "Passagem escura com moldura de luz.",
+        "pl": "Ciemne przejście w ramie świetlnej.",
+        "ru": "Тёмный проход со световой рамкой.",
+        "tr": "Işık çerçeveli koyu geçit.",
+        "zh": "带灯框的深色门洞。",
+        "ja": "光の枠が付いた暗い出入口。"
       },
-      "category_of": "Wall2m",
       "price": 340,
       "refund": 0.75,
       "unlock_level": 3,
       "picture": "icons/dark_doorway_1m.png",
       "model": {
         "file": "models/dark_doorway_1m.obj",
+        "up": "z"
+      },
+      "category": "More Walls"
+    },
+    {
+      "id": "MoreWallWhite2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "White wall 2 m",
+        "de": "Weiße Wand 2 m",
+        "fr": "Mur blanc 2 m",
+        "es": "Pared blanca 2 m",
+        "it": "Parete bianca 2 m",
+        "pt": "Parede branca 2 m",
+        "pl": "Biała ściana 2 m",
+        "ru": "Белая стена 2 м",
+        "tr": "Beyaz duvar 2 m",
+        "zh": "白墙 2 米",
+        "ja": "白い壁 2 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 290,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/white_wall_2m.png",
+      "model": {
+        "file": "models/white_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallWhite1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "White wall 1 m",
+        "de": "Weiße Wand 1 m",
+        "fr": "Mur blanc 1 m",
+        "es": "Pared blanca 1 m",
+        "it": "Parete bianca 1 m",
+        "pt": "Parede branca 1 m",
+        "pl": "Biała ściana 1 m",
+        "ru": "Белая стена 1 м",
+        "tr": "Beyaz duvar 1 m",
+        "zh": "白墙 1 米",
+        "ja": "白い壁 1 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 155,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/white_wall_1m.png",
+      "model": {
+        "file": "models/white_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBlack2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Black wall 2 m",
+        "de": "Schwarze Wand 2 m",
+        "fr": "Mur noir 2 m",
+        "es": "Pared negra 2 m",
+        "it": "Parete nera 2 m",
+        "pt": "Parede preta 2 m",
+        "pl": "Czarna ściana 2 m",
+        "ru": "Чёрная стена 2 м",
+        "tr": "Siyah duvar 2 m",
+        "zh": "黑墙 2 米",
+        "ja": "黒い壁 2 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 290,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/black_wall_2m.png",
+      "model": {
+        "file": "models/black_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBlack1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Black wall 1 m",
+        "de": "Schwarze Wand 1 m",
+        "fr": "Mur noir 1 m",
+        "es": "Pared negra 1 m",
+        "it": "Parete nera 1 m",
+        "pt": "Parede preta 1 m",
+        "pl": "Czarna ściana 1 m",
+        "ru": "Чёрная стена 1 м",
+        "tr": "Siyah duvar 1 m",
+        "zh": "黑墙 1 米",
+        "ja": "黒い壁 1 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 155,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/black_wall_1m.png",
+      "model": {
+        "file": "models/black_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallRed2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Red wall 2 m",
+        "de": "Rote Wand 2 m",
+        "fr": "Mur rouge 2 m",
+        "es": "Pared roja 2 m",
+        "it": "Parete rossa 2 m",
+        "pt": "Parede vermelha 2 m",
+        "pl": "Czerwona ściana 2 m",
+        "ru": "Красная стена 2 м",
+        "tr": "Kırmızı duvar 2 m",
+        "zh": "红墙 2 米",
+        "ja": "赤い壁 2 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 290,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/red_wall_2m.png",
+      "model": {
+        "file": "models/red_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallRed1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Red wall 1 m",
+        "de": "Rote Wand 1 m",
+        "fr": "Mur rouge 1 m",
+        "es": "Pared roja 1 m",
+        "it": "Parete rossa 1 m",
+        "pt": "Parede vermelha 1 m",
+        "pl": "Czerwona ściana 1 m",
+        "ru": "Красная стена 1 м",
+        "tr": "Kırmızı duvar 1 m",
+        "zh": "红墙 1 米",
+        "ja": "赤い壁 1 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 155,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/red_wall_1m.png",
+      "model": {
+        "file": "models/red_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBlue2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Blue wall 2 m",
+        "de": "Blaue Wand 2 m",
+        "fr": "Mur bleu 2 m",
+        "es": "Pared azul 2 m",
+        "it": "Parete blu 2 m",
+        "pt": "Parede azul 2 m",
+        "pl": "Niebieska ściana 2 m",
+        "ru": "Синяя стена 2 м",
+        "tr": "Mavi duvar 2 m",
+        "zh": "蓝墙 2 米",
+        "ja": "青い壁 2 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 290,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/blue_wall_2m.png",
+      "model": {
+        "file": "models/blue_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBlue1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Blue wall 1 m",
+        "de": "Blaue Wand 1 m",
+        "fr": "Mur bleu 1 m",
+        "es": "Pared azul 1 m",
+        "it": "Parete blu 1 m",
+        "pt": "Parede azul 1 m",
+        "pl": "Niebieska ściana 1 m",
+        "ru": "Синяя стена 1 м",
+        "tr": "Mavi duvar 1 m",
+        "zh": "蓝墙 1 米",
+        "ja": "青い壁 1 m"
+      },
+      "description": {
+        "en": "Plain wall in this colour.",
+        "de": "Glatte Wand in dieser Farbe.",
+        "fr": "Mur uni de cette couleur.",
+        "es": "Pared lisa de este color.",
+        "it": "Parete liscia di questo colore.",
+        "pt": "Parede lisa nesta cor.",
+        "pl": "Gładka ściana w tym kolorze.",
+        "ru": "Гладкая стена этого цвета.",
+        "tr": "Bu renkte düz duvar.",
+        "zh": "该颜色的平整墙面。",
+        "ja": "この色の無地の壁。"
+      },
+      "category": "More Walls",
+      "price": 155,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/blue_wall_1m.png",
+      "model": {
+        "file": "models/blue_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallWood2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Wooden wall 2 m",
+        "de": "Holzwand 2 m",
+        "fr": "Mur en bois 2 m",
+        "es": "Pared de madera 2 m",
+        "it": "Parete in legno 2 m",
+        "pt": "Parede de madeira 2 m",
+        "pl": "Drewniana ściana 2 m",
+        "ru": "Деревянная стена 2 м",
+        "tr": "Ahşap duvar 2 m",
+        "zh": "木墙 2 米",
+        "ja": "木の壁 2 m"
+      },
+      "description": {
+        "en": "Wall with wooden planks.",
+        "de": "Wand mit Holzdielen.",
+        "fr": "Mur en planches de bois.",
+        "es": "Pared de tablones de madera.",
+        "it": "Parete in assi di legno.",
+        "pt": "Parede de tábuas de madeira.",
+        "pl": "Ściana z drewnianych desek.",
+        "ru": "Стена из деревянных досок.",
+        "tr": "Ahşap kalaslı duvar.",
+        "zh": "木板墙面。",
+        "ja": "木の板張りの壁。"
+      },
+      "category": "More Walls",
+      "price": 340,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wood_wall_2m.png",
+      "model": {
+        "file": "models/wood_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallWood1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Wooden wall 1 m",
+        "de": "Holzwand 1 m",
+        "fr": "Mur en bois 1 m",
+        "es": "Pared de madera 1 m",
+        "it": "Parete in legno 1 m",
+        "pt": "Parede de madeira 1 m",
+        "pl": "Drewniana ściana 1 m",
+        "ru": "Деревянная стена 1 м",
+        "tr": "Ahşap duvar 1 m",
+        "zh": "木墙 1 米",
+        "ja": "木の壁 1 m"
+      },
+      "description": {
+        "en": "Wall with wooden planks.",
+        "de": "Wand mit Holzdielen.",
+        "fr": "Mur en planches de bois.",
+        "es": "Pared de tablones de madera.",
+        "it": "Parete in assi di legno.",
+        "pt": "Parede de tábuas de madeira.",
+        "pl": "Ściana z drewnianych desek.",
+        "ru": "Стена из деревянных досок.",
+        "tr": "Ahşap kalaslı duvar.",
+        "zh": "木板墙面。",
+        "ja": "木の板張りの壁。"
+      },
+      "category": "More Walls",
+      "price": 180,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wood_wall_1m.png",
+      "model": {
+        "file": "models/wood_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPowerLine25cm",
+      "base": "PowerRepeater",
+      "name": {
+        "en": "Power wall 25 cm",
+        "de": "Stromwand 25 cm",
+        "fr": "Mur électrique 25 cm",
+        "es": "Pared eléctrica 25 cm",
+        "it": "Parete elettrica 25 cm",
+        "pt": "Parede de energia 25 cm",
+        "pl": "Ściana z zasilaniem 25 cm",
+        "ru": "Стена с питанием 25 см",
+        "tr": "Elektrik duvarı 25 cm",
+        "zh": "供电墙 25 厘米",
+        "ja": "電源壁 25 cm"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 190,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/power_line_25cm.png",
+      "model": {
+        "file": "models/power_line_25cm.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallPowerLine1m",
+      "base": "PowerRepeater",
+      "name": {
+        "en": "Power wall 1 m",
+        "de": "Stromwand 1 m",
+        "fr": "Mur électrique 1 m",
+        "es": "Pared eléctrica 1 m",
+        "it": "Parete elettrica 1 m",
+        "pt": "Parede de energia 1 m",
+        "pl": "Ściana z zasilaniem 1 m",
+        "ru": "Стена с питанием 1 м",
+        "tr": "Elektrik duvarı 1 m",
+        "zh": "供电墙 1 米",
+        "ja": "電源壁 1 m"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 300,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/power_line_1m.png",
+      "model": {
+        "file": "models/power_line_1m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallNetworkLine25cm",
+      "base": "NetworkRepeater",
+      "name": {
+        "en": "Network wall 25 cm",
+        "de": "Netzwerkwand 25 cm",
+        "fr": "Mur réseau 25 cm",
+        "es": "Pared de red 25 cm",
+        "it": "Parete di rete 25 cm",
+        "pt": "Parede de rede 25 cm",
+        "pl": "Ściana sieciowa 25 cm",
+        "ru": "Стена с сетью 25 см",
+        "tr": "Ağ duvarı 25 cm",
+        "zh": "网络墙 25 厘米",
+        "ja": "ネットワーク壁 25 cm"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 190,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/net_line_25cm.png",
+      "model": {
+        "file": "models/net_line_25cm.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallNetworkLine1m",
+      "base": "NetworkRepeater",
+      "name": {
+        "en": "Network wall 1 m",
+        "de": "Netzwerkwand 1 m",
+        "fr": "Mur réseau 1 m",
+        "es": "Pared de red 1 m",
+        "it": "Parete di rete 1 m",
+        "pt": "Parede de rede 1 m",
+        "pl": "Ściana sieciowa 1 m",
+        "ru": "Стена с сетью 1 м",
+        "tr": "Ağ duvarı 1 m",
+        "zh": "网络墙 1 米",
+        "ja": "ネットワーク壁 1 m"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 300,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/net_line_1m.png",
+      "model": {
+        "file": "models/net_line_1m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallWaterLine25cm",
+      "base": "WaterRepeater",
+      "name": {
+        "en": "Fresh water wall 25 cm",
+        "de": "Frischwasserwand 25 cm",
+        "fr": "Mur d'eau propre 25 cm",
+        "es": "Pared de agua limpia 25 cm",
+        "it": "Parete acqua pulita 25 cm",
+        "pt": "Parede de água limpa 25 cm",
+        "pl": "Ściana z wodą 25 cm",
+        "ru": "Стена с водой 25 см",
+        "tr": "Temiz su duvarı 25 cm",
+        "zh": "供水墙 25 厘米",
+        "ja": "給水壁 25 cm"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 290,
+      "refund": 0.75,
+      "unlock_level": 4,
+      "picture": "icons/water_line_25cm.png",
+      "model": {
+        "file": "models/water_line_25cm.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallWaterLine1m",
+      "base": "WaterRepeater",
+      "name": {
+        "en": "Fresh water wall 1 m",
+        "de": "Frischwasserwand 1 m",
+        "fr": "Mur d'eau propre 1 m",
+        "es": "Pared de agua limpia 1 m",
+        "it": "Parete acqua pulita 1 m",
+        "pt": "Parede de água limpa 1 m",
+        "pl": "Ściana z wodą 1 m",
+        "ru": "Стена с водой 1 м",
+        "tr": "Temiz su duvarı 1 m",
+        "zh": "供水墙 1 米",
+        "ja": "給水壁 1 m"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 400,
+      "refund": 0.75,
+      "unlock_level": 4,
+      "picture": "icons/water_line_1m.png",
+      "model": {
+        "file": "models/water_line_1m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallDrainLine25cm",
+      "base": "DrainRepeater",
+      "name": {
+        "en": "Drain wall 25 cm",
+        "de": "Abwasserwand 25 cm",
+        "fr": "Mur d'évacuation 25 cm",
+        "es": "Pared de desagüe 25 cm",
+        "it": "Parete di scarico 25 cm",
+        "pt": "Parede de esgoto 25 cm",
+        "pl": "Ściana ze ściekami 25 cm",
+        "ru": "Стена со сливом 25 см",
+        "tr": "Atık su duvarı 25 cm",
+        "zh": "排水墙 25 厘米",
+        "ja": "排水壁 25 cm"
+      },
+      "description": {
+        "en": "Drain line in at the front, out at the back to the sewer. Pumps like the game's drain pump.",
+        "de": "Abwasser vorne rein, hinten raus zum Kanal. Pumpt wie die Abwasserpumpe im Spiel.",
+        "fr": "L'évacuation entre à l'avant et sort à l'arrière vers l'égout. Pompe comme celle du jeu.",
+        "es": "El desagüe entra por delante y sale por detrás al alcantarillado. Bombea como la bomba del juego.",
+        "it": "Lo scarico entra davanti ed esce dietro verso la fogna. Pompa come quella del gioco.",
+        "pt": "O esgoto entra na frente e sai atrás para a rede. Bombeia como a bomba do jogo.",
+        "pl": "Ścieki wchodzą z przodu, wychodzą z tyłu do kanału. Działa jak pompa ściekowa w grze.",
+        "ru": "Слив входит спереди и выходит сзади в канализацию. Качает, как насос в игре.",
+        "tr": "Atık su önden girer, arkadan kanalizasyona çıkar. Oyundaki pompa gibi çalışır.",
+        "zh": "排水从正面进、背面排入下水道，像游戏中的排水泵一样工作。",
+        "ja": "排水は正面から入り背面から下水へ。ゲームの排水ポンプと同じ働きです。"
+      },
+      "category": "More Walls",
+      "price": 340,
+      "refund": 0.75,
+      "unlock_level": 4,
+      "picture": "icons/drain_line_25cm.png",
+      "model": {
+        "file": "models/drain_line_25cm.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallDrainLine1m",
+      "base": "DrainRepeater",
+      "name": {
+        "en": "Drain wall 1 m",
+        "de": "Abwasserwand 1 m",
+        "fr": "Mur d'évacuation 1 m",
+        "es": "Pared de desagüe 1 m",
+        "it": "Parete di scarico 1 m",
+        "pt": "Parede de esgoto 1 m",
+        "pl": "Ściana ze ściekami 1 m",
+        "ru": "Стена со сливом 1 м",
+        "tr": "Atık su duvarı 1 m",
+        "zh": "排水墙 1 米",
+        "ja": "排水壁 1 m"
+      },
+      "description": {
+        "en": "Drain line in at the front, out at the back to the sewer. Pumps like the game's drain pump.",
+        "de": "Abwasser vorne rein, hinten raus zum Kanal. Pumpt wie die Abwasserpumpe im Spiel.",
+        "fr": "L'évacuation entre à l'avant et sort à l'arrière vers l'égout. Pompe comme celle du jeu.",
+        "es": "El desagüe entra por delante y sale por detrás al alcantarillado. Bombea como la bomba del juego.",
+        "it": "Lo scarico entra davanti ed esce dietro verso la fogna. Pompa come quella del gioco.",
+        "pt": "O esgoto entra na frente e sai atrás para a rede. Bombeia como a bomba do jogo.",
+        "pl": "Ścieki wchodzą z przodu, wychodzą z tyłu do kanału. Działa jak pompa ściekowa w grze.",
+        "ru": "Слив входит спереди и выходит сзади в канализацию. Качает, как насос в игре.",
+        "tr": "Atık su önden girer, arkadan kanalizasyona çıkar. Oyundaki pompa gibi çalışır.",
+        "zh": "排水从正面进、背面排入下水道，像游戏中的排水泵一样工作。",
+        "ja": "排水は正面から入り背面から下水へ。ゲームの排水ポンプと同じ働きです。"
+      },
+      "category": "More Walls",
+      "price": 450,
+      "refund": 0.75,
+      "unlock_level": 4,
+      "picture": "icons/drain_line_1m.png",
+      "model": {
+        "file": "models/drain_line_1m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallAirLine25cm",
+      "base": "AirRepeater",
+      "name": {
+        "en": "Ventilation wall 25 cm",
+        "de": "Lüftungswand 25 cm",
+        "fr": "Mur de ventilation 25 cm",
+        "es": "Pared de ventilación 25 cm",
+        "it": "Parete di ventilazione 25 cm",
+        "pt": "Parede de ventilação 25 cm",
+        "pl": "Ściana wentylacyjna 25 cm",
+        "ru": "Стена с вентиляцией 25 см",
+        "tr": "Havalandırma duvarı 25 cm",
+        "zh": "通风墙 25 厘米",
+        "ja": "換気壁 25 cm"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 240,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/air_line_25cm.png",
+      "model": {
+        "file": "models/air_line_25cm.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallAirLine1m",
+      "base": "AirRepeater",
+      "name": {
+        "en": "Ventilation wall 1 m",
+        "de": "Lüftungswand 1 m",
+        "fr": "Mur de ventilation 1 m",
+        "es": "Pared de ventilación 1 m",
+        "it": "Parete di ventilazione 1 m",
+        "pt": "Parede de ventilação 1 m",
+        "pl": "Ściana wentylacyjna 1 m",
+        "ru": "Стена с вентиляцией 1 м",
+        "tr": "Havalandırma duvarı 1 m",
+        "zh": "通风墙 1 米",
+        "ja": "換気壁 1 m"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 350,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/air_line_1m.png",
+      "model": {
+        "file": "models/air_line_1m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallAirLine2m",
+      "base": "AirRepeater",
+      "name": {
+        "en": "Ventilation wall 2 m",
+        "de": "Lüftungswand 2 m",
+        "fr": "Mur de ventilation 2 m",
+        "es": "Pared de ventilación 2 m",
+        "it": "Parete di ventilazione 2 m",
+        "pt": "Parede de ventilação 2 m",
+        "pl": "Ściana wentylacyjna 2 m",
+        "ru": "Стена с вентиляцией 2 м",
+        "tr": "Havalandırma duvarı 2 m",
+        "zh": "通风墙 2 米",
+        "ja": "換気壁 2 m"
+      },
+      "description": {
+        "en": "One line in at the back, out at the front. Extends it like the game's repeater.",
+        "de": "Eine Leitung hinten rein, vorne raus. Verlängert sie wie der Repeater im Spiel.",
+        "fr": "Une ligne entre à l'arrière et sort à l'avant. La prolonge comme le répéteur du jeu.",
+        "es": "Una línea entra por detrás y sale por delante. La alarga como el repetidor del juego.",
+        "it": "Una linea entra dietro ed esce davanti. La prolunga come il ripetitore del gioco.",
+        "pt": "Uma linha entra atrás e sai na frente. Prolonga como o repetidor do jogo.",
+        "pl": "Jedna linia wchodzi z tyłu, wychodzi z przodu. Przedłuża ją jak wzmacniak w grze.",
+        "ru": "Одна линия входит сзади и выходит спереди. Удлиняет её, как повторитель в игре.",
+        "tr": "Bir hat arkadan girer, önden çıkar. Oyundaki tekrarlayıcı gibi uzatır.",
+        "zh": "一条线路从背面进、正面出，像游戏中的中继器一样延长线路。",
+        "ja": "1本の線が背面から入り正面へ出ます。ゲームの中継器と同じく延長します。"
+      },
+      "category": "More Walls",
+      "price": 480,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/air_line_2m.png",
+      "model": {
+        "file": "models/air_line_2m.obj",
+        "up": "z",
+        "move": {
+          "InputPort": {
+            "at": [
+              -7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              180,
+              0
+            ]
+          },
+          "CablePort": {
+            "at": [
+              7,
+              0,
+              45
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallSmart2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Smart glass wall 2 m",
+        "de": "Smart-Glas-Wand 2 m",
+        "fr": "Mur en verre intelligent 2 m",
+        "es": "Pared de cristal inteligente 2 m",
+        "it": "Parete in vetro smart 2 m",
+        "pt": "Parede de vidro inteligente 2 m",
+        "pl": "Ściana ze smart szkła 2 m",
+        "ru": "Стена из смарт-стекла 2 м",
+        "tr": "Akıllı cam duvar 2 m",
+        "zh": "智能玻璃墙 2 米",
+        "ja": "スマートガラス壁 2 m"
+      },
+      "description": {
+        "en": "Press E at the switch: clear or frosted glass. The switch needs ModKit 0.8.7.",
+        "de": "E am Schalter drücken: klares oder milchiges Glas. Der Schalter braucht ModKit 0.8.7.",
+        "fr": "Appuie sur E à l'interrupteur : verre clair ou dépoli. L'interrupteur demande ModKit 0.8.7.",
+        "es": "Pulsa E en el interruptor: cristal claro o esmerilado. El interruptor necesita ModKit 0.8.7.",
+        "it": "Premi E sull'interruttore: vetro chiaro o satinato. L'interruttore richiede ModKit 0.8.7.",
+        "pt": "Aperte E no interruptor: vidro claro ou fosco. O interruptor precisa do ModKit 0.8.7.",
+        "pl": "Naciśnij E przy przełączniku: szkło przezroczyste lub mleczne. Przełącznik wymaga ModKit 0.8.7.",
+        "ru": "Нажмите E у выключателя: прозрачное или матовое стекло. Выключателю нужен ModKit 0.8.7.",
+        "tr": "Anahtarda E'ye bas: saydam veya buzlu cam. Anahtar için ModKit 0.8.7 gerekir.",
+        "zh": "在开关处按 E 切换透明或磨砂。开关需要 ModKit 0.8.7。",
+        "ja": "スイッチで E を押すと透明と曇りが切り替わります。スイッチには ModKit 0.8.7 が必要です。"
+      },
+      "category": "More Walls",
+      "price": 620,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/smart_glass_wall_2m.png",
+      "model": {
+        "file": "models/smart_glass_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallSlide2m",
+      "base": "Doorway",
+      "name": {
+        "en": "Sliding glass door 2 m",
+        "de": "Glasschiebetür 2 m",
+        "fr": "Porte vitrée coulissante 2 m",
+        "es": "Puerta corredera de cristal 2 m",
+        "it": "Porta scorrevole in vetro 2 m",
+        "pt": "Porta de vidro deslizante 2 m",
+        "pl": "Szklane drzwi przesuwne 2 m",
+        "ru": "Раздвижная стеклянная дверь 2 м",
+        "tr": "Cam sürgülü kapı 2 m",
+        "zh": "玻璃推拉门 2 米",
+        "ja": "ガラス引き戸 2 m"
+      },
+      "description": {
+        "en": "Opens by itself when somebody comes near.",
+        "de": "Öffnet sich von selbst, wenn jemand näher kommt.",
+        "fr": "S'ouvre seule quand quelqu'un approche.",
+        "es": "Se abre sola cuando alguien se acerca.",
+        "it": "Si apre da sola quando qualcuno si avvicina.",
+        "pt": "Abre sozinha quando alguém se aproxima.",
+        "pl": "Otwiera się sama, gdy ktoś podejdzie.",
+        "ru": "Открывается сама, когда кто-то подходит.",
+        "tr": "Biri yaklaşınca kendiliğinden açılır.",
+        "zh": "有人靠近时自动打开。",
+        "ja": "人が近づくと自動で開きます。"
+      },
+      "category": "More Walls",
+      "price": 780,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/sliding_door_2m.png",
+      "model": {
+        "file": "models/sliding_door_2m.obj",
+        "up": "z"
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallSign2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Sign wall 2 m",
+        "de": "Schilderwand 2 m",
+        "fr": "Mur à panneau 2 m",
+        "es": "Pared con cartel 2 m",
+        "it": "Parete con cartello 2 m",
+        "pt": "Parede com placa 2 m",
+        "pl": "Ściana z tablicą 2 m",
+        "ru": "Стена с табличкой 2 м",
+        "tr": "Tabelalı duvar 2 m",
+        "zh": "标牌墙 2 米",
+        "ja": "標識付き壁 2 m"
+      },
+      "description": {
+        "en": "Six signs. Press E at the button to change them (needs ModKit 0.8.7).",
+        "de": "Sechs Schilder. E am Knopf wechselt das Schild (braucht ModKit 0.8.7).",
+        "fr": "Six panneaux. Appuie sur E au bouton pour changer (ModKit 0.8.7 requis).",
+        "es": "Seis carteles. Pulsa E en el botón para cambiarlos (necesita ModKit 0.8.7).",
+        "it": "Sei cartelli. Premi E sul pulsante per cambiarli (richiede ModKit 0.8.7).",
+        "pt": "Seis placas. Aperte E no botão para trocar (precisa do ModKit 0.8.7).",
+        "pl": "Sześć tablic. Naciśnij E przy przycisku, aby zmienić (wymaga ModKit 0.8.7).",
+        "ru": "Шесть табличек. Нажмите E у кнопки, чтобы сменить (нужен ModKit 0.8.7).",
+        "tr": "Altı tabela. Değiştirmek için düğmede E'ye bas (ModKit 0.8.7 gerekir).",
+        "zh": "六种标牌。在按钮处按 E 切换（需要 ModKit 0.8.7）。",
+        "ja": "6種類の標識。ボタンで E を押すと切り替わります（ModKit 0.8.7 が必要）。"
+      },
+      "category": "More Walls",
+      "price": 320,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/sign_wall_2m.png",
+      "model": {
+        "file": "models/sign_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallLogo2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Logo wall 2 m",
+        "de": "Logo-Wand 2 m",
+        "fr": "Mur à logo 2 m",
+        "es": "Pared con logotipo 2 m",
+        "it": "Parete con logo 2 m",
+        "pt": "Parede com logo 2 m",
+        "pl": "Ściana z logo 2 m",
+        "ru": "Стена с логотипом 2 м",
+        "tr": "Logolu duvar 2 m",
+        "zh": "标志墙 2 米",
+        "ja": "ロゴ壁 2 m"
+      },
+      "description": {
+        "en": "Shows your own picture: replace logo.png in the mod folder.",
+        "de": "Zeigt dein eigenes Bild: logo.png im Mod-Ordner ersetzen.",
+        "fr": "Affiche ton image : remplace logo.png dans le dossier du mod.",
+        "es": "Muestra tu imagen: cambia logo.png en la carpeta del mod.",
+        "it": "Mostra la tua immagine: sostituisci logo.png nella cartella della mod.",
+        "pt": "Mostra sua imagem: troque o logo.png na pasta do mod.",
+        "pl": "Pokazuje własny obraz: podmień logo.png w folderze moda.",
+        "ru": "Показывает вашу картинку: замените logo.png в папке мода.",
+        "tr": "Kendi resmini gösterir: mod klasöründeki logo.png dosyasını değiştir.",
+        "zh": "显示你自己的图片：替换模组文件夹中的 logo.png。",
+        "ja": "自分の画像を表示します。MOD フォルダーの logo.png を差し替えてください。"
+      },
+      "category": "More Walls",
+      "price": 450,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/logo_wall_2m.png",
+      "model": {
+        "file": "models/logo_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPostWhite",
+      "base": "WallPillar",
+      "name": {
+        "en": "White wall post",
+        "de": "Weißer Wandpfosten",
+        "fr": "Poteau blanc",
+        "es": "Poste blanco",
+        "it": "Pilastro bianco",
+        "pt": "Pilar branco",
+        "pl": "Biały słupek",
+        "ru": "Белый столб",
+        "tr": "Beyaz duvar direği",
+        "zh": "白色墙柱",
+        "ja": "白い壁柱"
+      },
+      "description": {
+        "en": "Full-height post for corners, T-junctions and wall ends.",
+        "de": "Raumhoher Pfosten für Ecken, T-Stücke und Wandenden.",
+        "fr": "Poteau pleine hauteur pour angles, jonctions en T et extrémités.",
+        "es": "Poste de altura completa para esquinas, uniones en T y extremos.",
+        "it": "Pilastro a tutta altezza per angoli, giunzioni a T ed estremità.",
+        "pt": "Pilar de altura total para cantos, junções em T e pontas.",
+        "pl": "Słupek pełnej wysokości do narożników, połączeń T i końców ścian.",
+        "ru": "Столб в полную высоту для углов, Т-стыков и торцов стен.",
+        "tr": "Köşeler, T birleşimler ve duvar uçları için tam boy direk.",
+        "zh": "用于转角、T 形连接和墙端的全高立柱。",
+        "ja": "角、T字の接続部、壁の端に使う天井までの柱。"
+      },
+      "category": "More Walls",
+      "price": 90,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/post_white.png",
+      "model": {
+        "file": "models/post_white.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPostConcrete",
+      "base": "WallPillar",
+      "name": {
+        "en": "Concrete wall post",
+        "de": "Beton-Wandpfosten",
+        "fr": "Poteau en béton",
+        "es": "Poste de hormigón",
+        "it": "Pilastro in cemento",
+        "pt": "Pilar de concreto",
+        "pl": "Betonowy słupek",
+        "ru": "Бетонный столб",
+        "tr": "Beton duvar direği",
+        "zh": "混凝土墙柱",
+        "ja": "コンクリートの壁柱"
+      },
+      "description": {
+        "en": "Full-height post for corners, T-junctions and wall ends.",
+        "de": "Raumhoher Pfosten für Ecken, T-Stücke und Wandenden.",
+        "fr": "Poteau pleine hauteur pour angles, jonctions en T et extrémités.",
+        "es": "Poste de altura completa para esquinas, uniones en T y extremos.",
+        "it": "Pilastro a tutta altezza per angoli, giunzioni a T ed estremità.",
+        "pt": "Pilar de altura total para cantos, junções em T e pontas.",
+        "pl": "Słupek pełnej wysokości do narożników, połączeń T i końców ścian.",
+        "ru": "Столб в полную высоту для углов, Т-стыков и торцов стен.",
+        "tr": "Köşeler, T birleşimler ve duvar uçları için tam boy direk.",
+        "zh": "用于转角、T 形连接和墙端的全高立柱。",
+        "ja": "角、T字の接続部、壁の端に使う天井までの柱。"
+      },
+      "category": "More Walls",
+      "price": 100,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/post_concrete.png",
+      "model": {
+        "file": "models/post_concrete.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPostServer",
+      "base": "WallPillar",
+      "name": {
+        "en": "Server room wall post",
+        "de": "Serverraum-Wandpfosten",
+        "fr": "Poteau de salle serveur",
+        "es": "Poste de sala de servidores",
+        "it": "Pilastro della sala server",
+        "pt": "Pilar da sala de servidores",
+        "pl": "Słupek serwerowni",
+        "ru": "Столб серверной",
+        "tr": "Sunucu odası direği",
+        "zh": "机房墙柱",
+        "ja": "サーバールームの壁柱"
+      },
+      "description": {
+        "en": "Full-height post for corners, T-junctions and wall ends.",
+        "de": "Raumhoher Pfosten für Ecken, T-Stücke und Wandenden.",
+        "fr": "Poteau pleine hauteur pour angles, jonctions en T et extrémités.",
+        "es": "Poste de altura completa para esquinas, uniones en T y extremos.",
+        "it": "Pilastro a tutta altezza per angoli, giunzioni a T ed estremità.",
+        "pt": "Pilar de altura total para cantos, junções em T e pontas.",
+        "pl": "Słupek pełnej wysokości do narożników, połączeń T i końców ścian.",
+        "ru": "Столб в полную высоту для углов, Т-стыков и торцов стен.",
+        "tr": "Köşeler, T birleşimler ve duvar uçları için tam boy direk.",
+        "zh": "用于转角、T 形连接和墙端的全高立柱。",
+        "ja": "角、T字の接続部、壁の端に使う天井までの柱。"
+      },
+      "category": "More Walls",
+      "price": 140,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/post_server.png",
+      "model": {
+        "file": "models/post_server.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPostLoft",
+      "base": "WallPillar",
+      "name": {
+        "en": "Black steel wall post",
+        "de": "Schwarzer Stahl-Wandpfosten",
+        "fr": "Poteau en acier noir",
+        "es": "Poste de acero negro",
+        "it": "Pilastro in acciaio nero",
+        "pt": "Pilar de aço preto",
+        "pl": "Czarny stalowy słupek",
+        "ru": "Чёрный стальной столб",
+        "tr": "Siyah çelik duvar direği",
+        "zh": "黑钢墙柱",
+        "ja": "黒い鉄の壁柱"
+      },
+      "description": {
+        "en": "Full-height post for corners, T-junctions and wall ends.",
+        "de": "Raumhoher Pfosten für Ecken, T-Stücke und Wandenden.",
+        "fr": "Poteau pleine hauteur pour angles, jonctions en T et extrémités.",
+        "es": "Poste de altura completa para esquinas, uniones en T y extremos.",
+        "it": "Pilastro a tutta altezza per angoli, giunzioni a T ed estremità.",
+        "pt": "Pilar de altura total para cantos, junções em T e pontas.",
+        "pl": "Słupek pełnej wysokości do narożników, połączeń T i końców ścian.",
+        "ru": "Столб в полную высоту для углов, Т-стыков и торцов стен.",
+        "tr": "Köşeler, T birleşimler ve duvar uçları için tam boy direk.",
+        "zh": "用于转角、T 形连接和墙端的全高立柱。",
+        "ja": "角、T字の接続部、壁の端に使う天井までの柱。"
+      },
+      "category": "More Walls",
+      "price": 110,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/post_loft.png",
+      "model": {
+        "file": "models/post_loft.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallHalfConcrete1m",
+      "base": "HalfWall",
+      "name": {
+        "en": "Concrete half wall 1 m",
+        "de": "Halbhohe Betonwand 1 m",
+        "fr": "Muret en béton 1 m",
+        "es": "Muro bajo de hormigón 1 m",
+        "it": "Muretto in cemento 1 m",
+        "pt": "Meia parede de concreto 1 m",
+        "pl": "Betonowa niska ścianka 1 m",
+        "ru": "Низкая бетонная стена 1 м",
+        "tr": "Beton yarım duvar 1 m",
+        "zh": "混凝土矮墙 1 米",
+        "ja": "コンクリートの腰壁 1 m"
+      },
+      "description": {
+        "en": "1.1 m high, with a wooden top.",
+        "de": "1,1 Meter hoch, mit Holzabdeckung.",
+        "fr": "1,1 m de haut, avec dessus en bois.",
+        "es": "1,1 m de alto, con tapa de madera.",
+        "it": "Alta 1,1 m, con piano in legno.",
+        "pt": "1,1 m de altura, com tampo de madeira.",
+        "pl": "Wysokość 1,1 m, z drewnianym blatem.",
+        "ru": "Высота 1,1 м, с деревянным верхом.",
+        "tr": "1,1 m yüksekliğinde, ahşap üstlü.",
+        "zh": "高 1.1 米，带木质台面。",
+        "ja": "高さ1.1 m、木の天板付き。"
+      },
+      "category": "More Walls",
+      "price": 120,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/half_concrete_1m.png",
+      "model": {
+        "file": "models/half_concrete_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallHalfGlass1m",
+      "base": "HalfWall",
+      "name": {
+        "en": "Glass half wall 1 m",
+        "de": "Halbhohe Glaswand 1 m",
+        "fr": "Muret vitré 1 m",
+        "es": "Muro bajo de cristal 1 m",
+        "it": "Muretto in vetro 1 m",
+        "pt": "Meia parede de vidro 1 m",
+        "pl": "Szklana niska ścianka 1 m",
+        "ru": "Низкая стеклянная стена 1 м",
+        "tr": "Cam yarım duvar 1 m",
+        "zh": "玻璃矮墙 1 米",
+        "ja": "ガラスの腰壁 1 m"
+      },
+      "description": {
+        "en": "1.1 m high see-through glass with a handrail.",
+        "de": "1,1 Meter hohes, durchsichtiges Glas mit Handlauf.",
+        "fr": "Verre transparent de 1,1 m avec main courante.",
+        "es": "Cristal transparente de 1,1 m con pasamanos.",
+        "it": "Vetro trasparente alto 1,1 m con corrimano.",
+        "pt": "Vidro transparente de 1,1 m com corrimão.",
+        "pl": "Przezroczyste szkło 1,1 m z poręczą.",
+        "ru": "Прозрачное стекло высотой 1,1 м с поручнем.",
+        "tr": "1,1 m yüksekliğinde, korkuluklu saydam cam.",
+        "zh": "高 1.1 米的透明玻璃，带扶手。",
+        "ja": "高さ1.1 mの透明ガラス、手すり付き。"
+      },
+      "category": "More Walls",
+      "price": 160,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/half_glass_1m.png",
+      "model": {
+        "file": "models/half_glass_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallHalfServer1m",
+      "base": "HalfWall",
+      "name": {
+        "en": "Server room half wall 1 m",
+        "de": "Halbhohe Serverraumwand 1 m",
+        "fr": "Muret de salle serveur 1 m",
+        "es": "Muro bajo de sala de servidores 1 m",
+        "it": "Muretto della sala server 1 m",
+        "pt": "Meia parede da sala de servidores 1 m",
+        "pl": "Niska ścianka serwerowni 1 m",
+        "ru": "Низкая стена серверной 1 м",
+        "tr": "Sunucu odası yarım duvarı 1 m",
+        "zh": "机房矮墙 1 米",
+        "ja": "サーバールームの腰壁 1 m"
+      },
+      "description": {
+        "en": "1.1 m high, dark, with a light strip.",
+        "de": "1,1 Meter hoch, dunkel, mit Lichtstreifen.",
+        "fr": "1,1 m de haut, sombre, avec bande lumineuse.",
+        "es": "1,1 m de alto, oscuro, con tira de luz.",
+        "it": "Alta 1,1 m, scura, con striscia luminosa.",
+        "pt": "1,1 m de altura, escura, com faixa de luz.",
+        "pl": "Wysokość 1,1 m, ciemna, z paskiem świetlnym.",
+        "ru": "Высота 1,1 м, тёмная, со световой полосой.",
+        "tr": "1,1 m yüksekliğinde, koyu, ışık şeritli.",
+        "zh": "高 1.1 米，深色，带灯带。",
+        "ja": "高さ1.1 m、暗い色でライトストリップ付き。"
+      },
+      "category": "More Walls",
+      "price": 170,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/half_server_1m.png",
+      "model": {
+        "file": "models/half_server_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBrick2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Brick wall 2 m",
+        "de": "Ziegelwand 2 m",
+        "fr": "Mur en briques 2 m",
+        "es": "Pared de ladrillo 2 m",
+        "it": "Parete in mattoni 2 m",
+        "pt": "Parede de tijolos 2 m",
+        "pl": "Ściana z cegły 2 m",
+        "ru": "Кирпичная стена 2 м",
+        "tr": "Tuğla duvar 2 m",
+        "zh": "砖墙 2 米",
+        "ja": "レンガ壁 2 m"
+      },
+      "description": {
+        "en": "Red brick with mortar joints.",
+        "de": "Rote Ziegel mit Mörtelfugen.",
+        "fr": "Briques rouges à joints de mortier.",
+        "es": "Ladrillo rojo con juntas de mortero.",
+        "it": "Mattoni rossi con giunti di malta.",
+        "pt": "Tijolos vermelhos com juntas de argamassa.",
+        "pl": "Czerwona cegła ze spoinami.",
+        "ru": "Красный кирпич со швами раствора.",
+        "tr": "Harç derzli kırmızı tuğla.",
+        "zh": "带灰缝的红砖。",
+        "ja": "モルタル目地の赤レンガ。"
+      },
+      "category": "More Walls",
+      "price": 330,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/brick_wall_2m.png",
+      "model": {
+        "file": "models/brick_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallBrick1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Brick wall 1 m",
+        "de": "Ziegelwand 1 m",
+        "fr": "Mur en briques 1 m",
+        "es": "Pared de ladrillo 1 m",
+        "it": "Parete in mattoni 1 m",
+        "pt": "Parede de tijolos 1 m",
+        "pl": "Ściana z cegły 1 m",
+        "ru": "Кирпичная стена 1 м",
+        "tr": "Tuğla duvar 1 m",
+        "zh": "砖墙 1 米",
+        "ja": "レンガ壁 1 m"
+      },
+      "description": {
+        "en": "Red brick with mortar joints.",
+        "de": "Rote Ziegel mit Mörtelfugen.",
+        "fr": "Briques rouges à joints de mortier.",
+        "es": "Ladrillo rojo con juntas de mortero.",
+        "it": "Mattoni rossi con giunti di malta.",
+        "pt": "Tijolos vermelhos com juntas de argamassa.",
+        "pl": "Czerwona cegła ze spoinami.",
+        "ru": "Красный кирпич со швами раствора.",
+        "tr": "Harç derzli kırmızı tuğla.",
+        "zh": "带灰缝的红砖。",
+        "ja": "モルタル目地の赤レンガ。"
+      },
+      "category": "More Walls",
+      "price": 175,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/brick_wall_1m.png",
+      "model": {
+        "file": "models/brick_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallTile2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Tiled wall 2 m",
+        "de": "Fliesenwand 2 m",
+        "fr": "Mur carrelé 2 m",
+        "es": "Pared de azulejos 2 m",
+        "it": "Parete piastrellata 2 m",
+        "pt": "Parede de azulejos 2 m",
+        "pl": "Ściana z płytek 2 m",
+        "ru": "Стена с плиткой 2 м",
+        "tr": "Fayanslı duvar 2 m",
+        "zh": "瓷砖墙 2 米",
+        "ja": "タイル壁 2 m"
+      },
+      "description": {
+        "en": "Clean white tiles.",
+        "de": "Saubere weiße Fliesen.",
+        "fr": "Carreaux blancs et propres.",
+        "es": "Azulejos blancos y limpios.",
+        "it": "Piastrelle bianche e pulite.",
+        "pt": "Azulejos brancos e limpos.",
+        "pl": "Czyste białe płytki.",
+        "ru": "Чистая белая плитка.",
+        "tr": "Temiz beyaz fayanslar.",
+        "zh": "洁净的白色瓷砖。",
+        "ja": "清潔な白いタイル。"
+      },
+      "category": "More Walls",
+      "price": 330,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/tile_wall_2m.png",
+      "model": {
+        "file": "models/tile_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallTile1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Tiled wall 1 m",
+        "de": "Fliesenwand 1 m",
+        "fr": "Mur carrelé 1 m",
+        "es": "Pared de azulejos 1 m",
+        "it": "Parete piastrellata 1 m",
+        "pt": "Parede de azulejos 1 m",
+        "pl": "Ściana z płytek 1 m",
+        "ru": "Стена с плиткой 1 м",
+        "tr": "Fayanslı duvar 1 m",
+        "zh": "瓷砖墙 1 米",
+        "ja": "タイル壁 1 m"
+      },
+      "description": {
+        "en": "Clean white tiles.",
+        "de": "Saubere weiße Fliesen.",
+        "fr": "Carreaux blancs et propres.",
+        "es": "Azulejos blancos y limpios.",
+        "it": "Piastrelle bianche e pulite.",
+        "pt": "Azulejos brancos e limpos.",
+        "pl": "Czyste białe płytki.",
+        "ru": "Чистая белая плитка.",
+        "tr": "Temiz beyaz fayanslar.",
+        "zh": "洁净的白色瓷砖。",
+        "ja": "清潔な白いタイル。"
+      },
+      "category": "More Walls",
+      "price": 175,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/tile_wall_1m.png",
+      "model": {
+        "file": "models/tile_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallAcoustic2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Acoustic slat wall 2 m",
+        "de": "Akustik-Lamellenwand 2 m",
+        "fr": "Mur à tasseaux acoustiques 2 m",
+        "es": "Pared de listones acústicos 2 m",
+        "it": "Parete a listelli acustici 2 m",
+        "pt": "Parede de ripas acústicas 2 m",
+        "pl": "Ściana z lameli akustycznych 2 m",
+        "ru": "Стена с акустическими рейками 2 м",
+        "tr": "Akustik çıtalı duvar 2 m",
+        "zh": "吸音木条墙 2 米",
+        "ja": "吸音ルーバー壁 2 m"
+      },
+      "description": {
+        "en": "Wooden slats on a dark wall. Looks only, it does not dampen sound.",
+        "de": "Holzlamellen auf dunkler Wand. Nur Optik, sie dämpft keinen Schall.",
+        "fr": "Tasseaux de bois sur mur sombre. Décoratif, sans effet sur le son.",
+        "es": "Listones de madera sobre pared oscura. Solo estético, no amortigua el sonido.",
+        "it": "Listelli di legno su parete scura. Solo estetica, non attenua il suono.",
+        "pt": "Ripas de madeira em parede escura. Só visual, não abafa o som.",
+        "pl": "Drewniane lamele na ciemnej ścianie. Tylko wygląd, nie tłumią dźwięku.",
+        "ru": "Деревянные рейки на тёмной стене. Только вид, звук не глушит.",
+        "tr": "Koyu duvarda ahşap çıtalar. Yalnızca görünüm, sesi azaltmaz.",
+        "zh": "深色墙面上的木条。仅为外观，不会隔音。",
+        "ja": "暗い壁に木のルーバー。見た目だけで吸音効果はありません。"
+      },
+      "category": "More Walls",
+      "price": 390,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/acoustic_wall_2m.png",
+      "model": {
+        "file": "models/acoustic_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallAcoustic1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Acoustic slat wall 1 m",
+        "de": "Akustik-Lamellenwand 1 m",
+        "fr": "Mur à tasseaux acoustiques 1 m",
+        "es": "Pared de listones acústicos 1 m",
+        "it": "Parete a listelli acustici 1 m",
+        "pt": "Parede de ripas acústicas 1 m",
+        "pl": "Ściana z lameli akustycznych 1 m",
+        "ru": "Стена с акустическими рейками 1 м",
+        "tr": "Akustik çıtalı duvar 1 m",
+        "zh": "吸音木条墙 1 米",
+        "ja": "吸音ルーバー壁 1 m"
+      },
+      "description": {
+        "en": "Wooden slats on a dark wall. Looks only, it does not dampen sound.",
+        "de": "Holzlamellen auf dunkler Wand. Nur Optik, sie dämpft keinen Schall.",
+        "fr": "Tasseaux de bois sur mur sombre. Décoratif, sans effet sur le son.",
+        "es": "Listones de madera sobre pared oscura. Solo estético, no amortigua el sonido.",
+        "it": "Listelli di legno su parete scura. Solo estetica, non attenua il suono.",
+        "pt": "Ripas de madeira em parede escura. Só visual, não abafa o som.",
+        "pl": "Drewniane lamele na ciemnej ścianie. Tylko wygląd, nie tłumią dźwięku.",
+        "ru": "Деревянные рейки на тёмной стене. Только вид, звук не глушит.",
+        "tr": "Koyu duvarda ahşap çıtalar. Yalnızca görünüm, sesi azaltmaz.",
+        "zh": "深色墙面上的木条。仅为外观，不会隔音。",
+        "ja": "暗い壁に木のルーバー。見た目だけで吸音効果はありません。"
+      },
+      "category": "More Walls",
+      "price": 205,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/acoustic_wall_1m.png",
+      "model": {
+        "file": "models/acoustic_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPrivacy2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Office glass wall 2 m",
+        "de": "Büro-Glaswand 2 m",
+        "fr": "Mur vitré de bureau 2 m",
+        "es": "Pared de cristal de oficina 2 m",
+        "it": "Vetrata da ufficio 2 m",
+        "pt": "Parede de vidro de escritório 2 m",
+        "pl": "Biurowa ściana szklana 2 m",
+        "ru": "Офисная стеклянная стена 2 м",
+        "tr": "Ofis cam duvarı 2 m",
+        "zh": "办公室玻璃墙 2 米",
+        "ja": "オフィスのガラス壁 2 m"
+      },
+      "description": {
+        "en": "See-through glass with a frosted band for privacy.",
+        "de": "Durchsichtiges Glas mit milchigem Streifen als Sichtschutz.",
+        "fr": "Verre transparent avec bande dépolie pour l'intimité.",
+        "es": "Cristal transparente con franja esmerilada para privacidad.",
+        "it": "Vetro trasparente con fascia satinata per la privacy.",
+        "pt": "Vidro transparente com faixa fosca para privacidade.",
+        "pl": "Przezroczyste szkło z mlecznym pasem dla prywatności.",
+        "ru": "Прозрачное стекло с матовой полосой для приватности.",
+        "tr": "Mahremiyet için buzlu şeritli saydam cam.",
+        "zh": "带磨砂隐私带的透明玻璃。",
+        "ja": "目隠しの曇り帯が付いた透明ガラス。"
+      },
+      "category": "More Walls",
+      "price": 440,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/privacy_wall_2m.png",
+      "model": {
+        "file": "models/privacy_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPrivacy1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Office glass wall 1 m",
+        "de": "Büro-Glaswand 1 m",
+        "fr": "Mur vitré de bureau 1 m",
+        "es": "Pared de cristal de oficina 1 m",
+        "it": "Vetrata da ufficio 1 m",
+        "pt": "Parede de vidro de escritório 1 m",
+        "pl": "Biurowa ściana szklana 1 m",
+        "ru": "Офисная стеклянная стена 1 м",
+        "tr": "Ofis cam duvarı 1 m",
+        "zh": "办公室玻璃墙 1 米",
+        "ja": "オフィスのガラス壁 1 m"
+      },
+      "description": {
+        "en": "See-through glass with a frosted band for privacy.",
+        "de": "Durchsichtiges Glas mit milchigem Streifen als Sichtschutz.",
+        "fr": "Verre transparent avec bande dépolie pour l'intimité.",
+        "es": "Cristal transparente con franja esmerilada para privacidad.",
+        "it": "Vetro trasparente con fascia satinata per la privacy.",
+        "pt": "Vidro transparente com faixa fosca para privacidade.",
+        "pl": "Przezroczyste szkło z mlecznym pasem dla prywatności.",
+        "ru": "Прозрачное стекло с матовой полосой для приватности.",
+        "tr": "Mahremiyet için buzlu şeritli saydam cam.",
+        "zh": "带磨砂隐私带的透明玻璃。",
+        "ja": "目隠しの曇り帯が付いた透明ガラス。"
+      },
+      "category": "More Walls",
+      "price": 240,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/privacy_wall_1m.png",
+      "model": {
+        "file": "models/privacy_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallSmart1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Smart glass wall 1 m",
+        "de": "Smart-Glas-Wand 1 m",
+        "fr": "Mur en verre intelligent 1 m",
+        "es": "Pared de cristal inteligente 1 m",
+        "it": "Parete in vetro smart 1 m",
+        "pt": "Parede de vidro inteligente 1 m",
+        "pl": "Ściana ze smart szkła 1 m",
+        "ru": "Стена из смарт-стекла 1 м",
+        "tr": "Akıllı cam duvar 1 m",
+        "zh": "智能玻璃墙 1 米",
+        "ja": "スマートガラス壁 1 m"
+      },
+      "description": {
+        "en": "Press E at the switch: clear or frosted glass. The switch needs ModKit 0.8.7.",
+        "de": "E am Schalter drücken: klares oder milchiges Glas. Der Schalter braucht ModKit 0.8.7.",
+        "fr": "Appuie sur E à l'interrupteur : verre clair ou dépoli. L'interrupteur demande ModKit 0.8.7.",
+        "es": "Pulsa E en el interruptor: cristal claro o esmerilado. El interruptor necesita ModKit 0.8.7.",
+        "it": "Premi E sull'interruttore: vetro chiaro o satinato. L'interruttore richiede ModKit 0.8.7.",
+        "pt": "Aperte E no interruptor: vidro claro ou fosco. O interruptor precisa do ModKit 0.8.7.",
+        "pl": "Naciśnij E przy przełączniku: szkło przezroczyste lub mleczne. Przełącznik wymaga ModKit 0.8.7.",
+        "ru": "Нажмите E у выключателя: прозрачное или матовое стекло. Выключателю нужен ModKit 0.8.7.",
+        "tr": "Anahtarda E'ye bas: saydam veya buzlu cam. Anahtar için ModKit 0.8.7 gerekir.",
+        "zh": "在开关处按 E 切换透明或磨砂。开关需要 ModKit 0.8.7。",
+        "ja": "スイッチで E を押すと透明と曇りが切り替わります。スイッチには ModKit 0.8.7 が必要です。"
+      },
+      "category": "More Walls",
+      "price": 340,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/smart_glass_wall_1m.png",
+      "model": {
+        "file": "models/smart_glass_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallSlideDark2m",
+      "base": "Doorway",
+      "name": {
+        "en": "Server room sliding door 2 m",
+        "de": "Serverraum-Schiebetür 2 m",
+        "fr": "Porte coulissante de salle serveur 2 m",
+        "es": "Puerta corredera de sala de servidores 2 m",
+        "it": "Porta scorrevole della sala server 2 m",
+        "pt": "Porta deslizante da sala de servidores 2 m",
+        "pl": "Drzwi przesuwne serwerowni 2 m",
+        "ru": "Раздвижная дверь серверной 2 м",
+        "tr": "Sunucu odası sürgülü kapısı 2 m",
+        "zh": "机房推拉门 2 米",
+        "ja": "サーバールームの引き戸 2 m"
+      },
+      "description": {
+        "en": "Dark, with a light frame. Opens by itself when somebody comes near.",
+        "de": "Dunkel mit Lichtrahmen. Öffnet sich von selbst, wenn jemand näher kommt.",
+        "fr": "Sombre, avec cadre lumineux. S'ouvre seule quand quelqu'un approche.",
+        "es": "Oscura, con marco de luz. Se abre sola cuando alguien se acerca.",
+        "it": "Scura, con cornice luminosa. Si apre da sola quando qualcuno si avvicina.",
+        "pt": "Escura, com moldura de luz. Abre sozinha quando alguém se aproxima.",
+        "pl": "Ciemne, z ramą świetlną. Otwierają się same, gdy ktoś podejdzie.",
+        "ru": "Тёмная, со световой рамкой. Открывается сама, когда кто-то подходит.",
+        "tr": "Koyu, ışık çerçeveli. Biri yaklaşınca kendiliğinden açılır.",
+        "zh": "深色，带灯框。有人靠近时自动打开。",
+        "ja": "暗い色で光の枠付き。人が近づくと自動で開きます。"
+      },
+      "category": "More Walls",
+      "price": 860,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/sliding_door_dark_2m.png",
+      "model": {
+        "file": "models/sliding_door_dark_2m.obj",
+        "up": "z"
+      },
+      "footprint": "model"
+    },
+    {
+      "id": "MoreWallConcreteDoor1m",
+      "base": "Doorway",
+      "name": {
+        "en": "Concrete doorway",
+        "de": "Beton-Durchgang",
+        "fr": "Passage en béton",
+        "es": "Paso de hormigón",
+        "it": "Passaggio in cemento",
+        "pt": "Passagem de concreto",
+        "pl": "Betonowe przejście",
+        "ru": "Бетонный проход",
+        "tr": "Beton geçit",
+        "zh": "混凝土门洞",
+        "ja": "コンクリートの出入口"
+      },
+      "description": {
+        "en": "A doorway in exposed concrete.",
+        "de": "Ein Durchgang in Sichtbeton.",
+        "fr": "Un passage en béton brut.",
+        "es": "Un paso de hormigón visto.",
+        "it": "Un passaggio in cemento a vista.",
+        "pt": "Uma passagem em concreto aparente.",
+        "pl": "Przejście z betonu architektonicznego.",
+        "ru": "Проход в открытом бетоне.",
+        "tr": "Brüt betonda bir geçit.",
+        "zh": "清水混凝土门洞。",
+        "ja": "打ち放しコンクリートの出入口。"
+      },
+      "category": "More Walls",
+      "price": 220,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/concrete_doorway_1m.png",
+      "model": {
+        "file": "models/concrete_doorway_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallWoodDoor1m",
+      "base": "Doorway",
+      "name": {
+        "en": "Wooden doorway",
+        "de": "Holz-Durchgang",
+        "fr": "Passage en bois",
+        "es": "Paso de madera",
+        "it": "Passaggio in legno",
+        "pt": "Passagem de madeira",
+        "pl": "Drewniane przejście",
+        "ru": "Деревянный проход",
+        "tr": "Ahşap geçit",
+        "zh": "木质门洞",
+        "ja": "木の出入口"
+      },
+      "description": {
+        "en": "A doorway in a wooden wall.",
+        "de": "Ein Durchgang in einer Holzwand.",
+        "fr": "Un passage dans un mur en bois.",
+        "es": "Un paso en una pared de madera.",
+        "it": "Un passaggio in una parete di legno.",
+        "pt": "Uma passagem em parede de madeira.",
+        "pl": "Przejście w drewnianej ścianie.",
+        "ru": "Проход в деревянной стене.",
+        "tr": "Ahşap duvarda bir geçit.",
+        "zh": "木墙上的门洞。",
+        "ja": "木の壁の出入口。"
+      },
+      "category": "More Walls",
+      "price": 250,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wood_doorway_1m.png",
+      "model": {
+        "file": "models/wood_doorway_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallStatus2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Rack status wall 2 m",
+        "de": "Rack-Statuswand 2 m",
+        "fr": "Mur d'état des racks 2 m",
+        "es": "Pared de estado de racks 2 m",
+        "it": "Parete stato rack 2 m",
+        "pt": "Parede de status dos racks 2 m",
+        "pl": "Ściana statusu szaf 2 m",
+        "ru": "Стена состояния стоек 2 м",
+        "tr": "Kabin durum duvarı 2 m",
+        "zh": "机架状态墙 2 米",
+        "ja": "ラック状態の壁 2 m"
+      },
+      "description": {
+        "en": "Shows if all racks are fine, slowed down, or without power or network. Needs ModKit 0.8.6.",
+        "de": "Zeigt, ob alle Racks laufen, gedrosselt sind oder Strom oder Netzwerk fehlt. Braucht ModKit 0.8.6.",
+        "fr": "Indique si les racks vont bien, sont ralentis ou sans courant ni réseau. ModKit 0.8.6 requis.",
+        "es": "Muestra si los racks van bien, van lentos o les falta corriente o red. Necesita ModKit 0.8.6.",
+        "it": "Mostra se i rack vanno bene, sono rallentati o senza corrente o rete. Richiede ModKit 0.8.6.",
+        "pt": "Mostra se os racks estão bem, lentos ou sem energia ou rede. Precisa do ModKit 0.8.6.",
+        "pl": "Pokazuje, czy szafy działają, są spowolnione lub bez prądu albo sieci. Wymaga ModKit 0.8.6.",
+        "ru": "Показывает, всё ли в порядке со стойками, замедлены ли они, нет ли питания или сети. Нужен ModKit 0.8.6.",
+        "tr": "Kabinlerin iyi, yavaşlamış ya da elektriksiz veya ağsız olduğunu gösterir. ModKit 0.8.6 gerekir.",
+        "zh": "显示机架是否正常、降速，或缺少电源或网络。需要 ModKit 0.8.6。",
+        "ja": "ラックが正常か、低速か、電源やネットワークがないかを表示します。ModKit 0.8.6 が必要です。"
+      },
+      "category": "More Walls",
+      "price": 520,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/status_wall_2m.png",
+      "model": {
+        "file": "models/status_wall_2m.obj",
         "up": "z"
       }
     }

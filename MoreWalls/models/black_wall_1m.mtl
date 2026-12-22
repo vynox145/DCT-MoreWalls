@@ -1,0 +1,16 @@
+newmtl MW_Frame
+Kd 0.160000 0.220000 0.260000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_ColBlack
+Kd 0.035000 0.037000 0.040000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

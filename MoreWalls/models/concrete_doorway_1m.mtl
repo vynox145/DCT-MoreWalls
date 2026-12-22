@@ -1,0 +1,16 @@
+newmtl MW_Concrete
+Kd 0.500000 0.510000 0.500000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_ConcreteJoint
+Kd 0.240000 0.250000 0.250000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

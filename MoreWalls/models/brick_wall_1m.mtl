@@ -1,0 +1,24 @@
+newmtl MW_BrickA
+Kd 0.340000 0.105000 0.060000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_BrickB
+Kd 0.270000 0.080000 0.048000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Mortar
+Kd 0.420000 0.400000 0.370000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

@@ -1,0 +1,24 @@
+newmtl MW_Dark
+Kd 0.030000 0.036000 0.045000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_WoodA
+Kd 0.360000 0.190000 0.085000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_WoodB
+Kd 0.290000 0.145000 0.062000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

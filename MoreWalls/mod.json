@@ -1,9 +1,9 @@
 {
   "id": "MoreWalls",
   "name": "More Walls",
-  "version": "1.1.0",
+  "version": "1.4.0",
   "author": "Community",
-  "description": "Adds window, glass, concrete, server room and door walls to the Data Center Tycoon build menu under Walls. The glass is see-through.",
+  "description": "Adds 65 walls in their own build menu tab \"More Walls\": see-through glass, colours, sliding doors, signs, and working power, network, water, drain and air walls.",
   "enabled": true,
   "min_modkit": "0.8.4",
   "multiplayer": "host_only",
@@ -14,35 +14,236 @@
       "default": "normal",
       "label": {
         "en": "Glass tint",
-        "de": "Glastönung"
+        "de": "Glastönung",
+        "fr": "Teinte du verre",
+        "es": "Tinte del cristal",
+        "it": "Tinta del vetro",
+        "pt": "Tom do vidro",
+        "pl": "Odcień szkła",
+        "ru": "Тонировка стекла",
+        "tr": "Cam tonu",
+        "zh": "玻璃色调",
+        "ja": "ガラスの色合い"
       },
       "help": {
         "en": "Takes effect after a restart of the game.",
-        "de": "Wirkt nach einem Neustart des Spiels."
+        "de": "Wirkt nach einem Neustart des Spiels.",
+        "fr": "Actif après un redémarrage du jeu.",
+        "es": "Se aplica al reiniciar el juego.",
+        "it": "Ha effetto dopo il riavvio del gioco.",
+        "pt": "Vale após reiniciar o jogo.",
+        "pl": "Działa po ponownym uruchomieniu gry.",
+        "ru": "Вступит в силу после перезапуска игры.",
+        "tr": "Oyun yeniden başlatılınca geçerli olur.",
+        "zh": "重启游戏后生效。",
+        "ja": "ゲームの再起動後に反映されます。"
       },
       "options": [
         {
           "value": "clear",
           "label": {
             "en": "Clear",
-            "de": "Klar"
+            "de": "Klar",
+            "fr": "Clair",
+            "es": "Claro",
+            "it": "Chiaro",
+            "pt": "Claro",
+            "pl": "Przezroczyste",
+            "ru": "Прозрачное",
+            "tr": "Saydam",
+            "zh": "透明",
+            "ja": "透明"
           }
         },
         {
           "value": "normal",
           "label": {
             "en": "Light blue",
-            "de": "Leicht blau"
+            "de": "Leicht blau",
+            "fr": "Bleu clair",
+            "es": "Azul claro",
+            "it": "Azzurro",
+            "pt": "Azul-claro",
+            "pl": "Lekko niebieskie",
+            "ru": "Голубоватое",
+            "tr": "Açık mavi",
+            "zh": "浅蓝",
+            "ja": "薄い青"
           }
         },
         {
           "value": "dark",
           "label": {
             "en": "Dark",
-            "de": "Dunkel"
+            "de": "Dunkel",
+            "fr": "Foncé",
+            "es": "Oscuro",
+            "it": "Scuro",
+            "pt": "Escuro",
+            "pl": "Ciemne",
+            "ru": "Тёмное",
+            "tr": "Koyu",
+            "zh": "深色",
+            "ja": "暗い"
           }
         }
       ]
+    },
+    {
+      "key": "led",
+      "type": "choice",
+      "default": "blue",
+      "label": {
+        "en": "Colour of the light strips",
+        "de": "Farbe der Lichtstreifen",
+        "fr": "Couleur des bandes lumineuses",
+        "es": "Color de las tiras de luz",
+        "it": "Colore delle strisce luminose",
+        "pt": "Cor das faixas de luz",
+        "pl": "Kolor pasków świetlnych",
+        "ru": "Цвет световых полос",
+        "tr": "Işık şeritlerinin rengi",
+        "zh": "灯带颜色",
+        "ja": "ライトストリップの色"
+      },
+      "help": {
+        "en": "Takes effect after a restart of the game.",
+        "de": "Wirkt nach einem Neustart des Spiels.",
+        "fr": "Actif après un redémarrage du jeu.",
+        "es": "Se aplica al reiniciar el juego.",
+        "it": "Ha effetto dopo il riavvio del gioco.",
+        "pt": "Vale após reiniciar o jogo.",
+        "pl": "Działa po ponownym uruchomieniu gry.",
+        "ru": "Вступит в силу после перезапуска игры.",
+        "tr": "Oyun yeniden başlatılınca geçerli olur.",
+        "zh": "重启游戏后生效。",
+        "ja": "ゲームの再起動後に反映されます。"
+      },
+      "options": [
+        {
+          "value": "blue",
+          "label": {
+            "en": "Blue",
+            "de": "Blau",
+            "fr": "Bleu",
+            "es": "Azul",
+            "it": "Blu",
+            "pt": "Azul",
+            "pl": "Niebieski",
+            "ru": "Синий",
+            "tr": "Mavi",
+            "zh": "蓝色",
+            "ja": "青"
+          }
+        },
+        {
+          "value": "white",
+          "label": {
+            "en": "White",
+            "de": "Weiß",
+            "fr": "Blanc",
+            "es": "Blanco",
+            "it": "Bianco",
+            "pt": "Branco",
+            "pl": "Biały",
+            "ru": "Белый",
+            "tr": "Beyaz",
+            "zh": "白色",
+            "ja": "白"
+          }
+        },
+        {
+          "value": "green",
+          "label": {
+            "en": "Green",
+            "de": "Grün",
+            "fr": "Vert",
+            "es": "Verde",
+            "it": "Verde",
+            "pt": "Verde",
+            "pl": "Zielony",
+            "ru": "Зелёный",
+            "tr": "Yeşil",
+            "zh": "绿色",
+            "ja": "緑"
+          }
+        },
+        {
+          "value": "purple",
+          "label": {
+            "en": "Purple",
+            "de": "Lila",
+            "fr": "Violet",
+            "es": "Morado",
+            "it": "Viola",
+            "pt": "Roxo",
+            "pl": "Fioletowy",
+            "ru": "Фиолетовый",
+            "tr": "Mor",
+            "zh": "紫色",
+            "ja": "紫"
+          }
+        },
+        {
+          "value": "orange",
+          "label": {
+            "en": "Orange",
+            "de": "Orange",
+            "fr": "Orange",
+            "es": "Naranja",
+            "it": "Arancione",
+            "pt": "Laranja",
+            "pl": "Pomarańczowy",
+            "ru": "Оранжевый",
+            "tr": "Turuncu",
+            "zh": "橙色",
+            "ja": "オレンジ"
+          }
+        }
+      ]
+    },
+    {
+      "key": "led_status",
+      "type": "bool",
+      "default": true,
+      "label": {
+        "en": "Light strips show rack problems",
+        "de": "Lichtstreifen zeigen Rack-Probleme",
+        "fr": "Les bandes signalent les problèmes de rack",
+        "es": "Las tiras avisan de problemas en racks",
+        "it": "Le strisce segnalano problemi dei rack",
+        "pt": "As faixas mostram problemas nos racks",
+        "pl": "Paski pokazują problemy szaf",
+        "ru": "Полосы показывают проблемы стоек",
+        "tr": "Şeritler kabin sorunlarını gösterir",
+        "zh": "灯带显示机架问题",
+        "ja": "ストリップでラックの問題を表示"
+      },
+      "help": {
+        "en": "Red: a rack within 8 m has no power or network. Yellow: a rack is throttled. Needs ModKit 0.8.6.",
+        "de": "Rot: Ein Rack im Umkreis von 8 m hat keinen Strom oder kein Netzwerk. Gelb: Ein Rack ist gedrosselt. Braucht ModKit 0.8.6.",
+        "fr": "Rouge : un rack à moins de 8 m n'a pas de courant ou de réseau. Jaune : un rack est ralenti. ModKit 0.8.6 requis.",
+        "es": "Rojo: un rack a menos de 8 m no tiene corriente o red. Amarillo: un rack va limitado. Necesita ModKit 0.8.6.",
+        "it": "Rosso: un rack entro 8 m è senza corrente o rete. Giallo: un rack è rallentato. Richiede ModKit 0.8.6.",
+        "pt": "Vermelho: um rack a até 8 m está sem energia ou rede. Amarelo: um rack está lento. Precisa do ModKit 0.8.6.",
+        "pl": "Czerwony: szafa w promieniu 8 m nie ma prądu lub sieci. Żółty: szafa jest spowolniona. Wymaga ModKit 0.8.6.",
+        "ru": "Красный: у стойки в радиусе 8 м нет питания или сети. Жёлтый: стойка замедлена. Нужен ModKit 0.8.6.",
+        "tr": "Kırmızı: 8 m içindeki bir kabinde elektrik veya ağ yok. Sarı: bir kabin yavaşlatılmış. ModKit 0.8.6 gerekir.",
+        "zh": "红色：8 米内有机架缺少电源或网络。黄色：有机架被降速。需要 ModKit 0.8.6。",
+        "ja": "赤：8 m以内のラックに電源またはネットワークがありません。黄：ラックが低速です。ModKit 0.8.6 が必要です。"
+      }
     }
-  ]
+  ],
+  "descriptions": {
+    "de": "Fügt 65 Wände im eigenen Bau-Menü-Tab \"More Walls\" hinzu: durchsichtiges Glas, Farben, Schiebetüren, Schilder und funktionierende Wände für Strom, Netzwerk, Wasser, Abwasser und Luft.",
+    "fr": "Ajoute 65 murs dans leur propre onglet « More Walls » : verre transparent, couleurs, portes coulissantes, panneaux et murs fonctionnels pour courant, réseau, eau, évacuation et air.",
+    "es": "Añade 65 paredes en su propia pestaña \"More Walls\": cristal transparente, colores, puertas correderas, carteles y paredes funcionales de corriente, red, agua, desagüe y aire.",
+    "it": "Aggiunge 65 pareti nella scheda \"More Walls\": vetro trasparente, colori, porte scorrevoli, cartelli e pareti funzionanti per corrente, rete, acqua, scarico e aria.",
+    "pt": "Adiciona 65 paredes na aba própria \"More Walls\": vidro transparente, cores, portas deslizantes, placas e paredes funcionais de energia, rede, água, esgoto e ar.",
+    "pl": "Dodaje 65 ścian na osobnej karcie \"More Walls\": przezroczyste szkło, kolory, drzwi przesuwne, tablice oraz działające ściany z prądem, siecią, wodą, ściekami i powietrzem.",
+    "ru": "Добавляет стены (65) на отдельную вкладку \"More Walls\": прозрачное стекло, цвета, раздвижные двери, таблички и рабочие стены с питанием, сетью, водой, сливом и воздухом.",
+    "tr": "Kendi \"More Walls\" sekmesinde 65 duvar ekler: saydam cam, renkler, sürgülü kapılar, tabelalar ve çalışan elektrik, ağ, su, atık su ve hava duvarları.",
+    "zh": "在独立标签页“More Walls”中添加 65 种墙：透明玻璃、多种颜色、推拉门、标牌，以及可用的供电、网络、供水、排水和通风墙。",
+    "ja": "専用タブ「More Walls」に65種類の壁を追加：透明ガラス、カラー、引き戸、標識、実際に使える電源・ネットワーク・給水・排水・換気の壁。"
+  }
 }

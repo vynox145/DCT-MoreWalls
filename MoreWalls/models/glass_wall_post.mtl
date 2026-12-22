@@ -1,0 +1,32 @@
+newmtl MW_Drywall
+Kd 0.720000 0.770000 0.780000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Frame
+Kd 0.160000 0.220000 0.260000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Seam
+Kd 0.550000 0.620000 0.640000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+
+newmtl MW_Safety
+Kd 0.950000 0.580000 0.080000
+Ka 1 1 1
+Ks 0.2 0.2 0.2
+Ns 100
+d 1.0
+illum 2
+

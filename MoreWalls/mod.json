@@ -1,0 +1,48 @@
+{
+  "id": "MoreWalls",
+  "name": "More Walls",
+  "version": "1.1.0",
+  "author": "Community",
+  "description": "Adds window, glass, concrete, server room and door walls to the Data Center Tycoon build menu under Walls. The glass is see-through.",
+  "enabled": true,
+  "min_modkit": "0.8.4",
+  "multiplayer": "host_only",
+  "settings": [
+    {
+      "key": "glass",
+      "type": "choice",
+      "default": "normal",
+      "label": {
+        "en": "Glass tint",
+        "de": "Glastönung"
+      },
+      "help": {
+        "en": "Takes effect after a restart of the game.",
+        "de": "Wirkt nach einem Neustart des Spiels."
+      },
+      "options": [
+        {
+          "value": "clear",
+          "label": {
+            "en": "Clear",
+            "de": "Klar"
+          }
+        },
+        {
+          "value": "normal",
+          "label": {
+            "en": "Light blue",
+            "de": "Leicht blau"
+          }
+        },
+        {
+          "value": "dark",
+          "label": {
+            "en": "Dark",
+            "de": "Dunkel"
+          }
+        }
+      ]
+    }
+  ]
+}

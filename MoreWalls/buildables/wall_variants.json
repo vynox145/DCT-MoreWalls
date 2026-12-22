@@ -1,0 +1,424 @@
+{
+  "buildables": [
+    {
+      "id": "MoreWallWindow2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Window wall 2 m",
+        "de": "Fensterwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre wall with a blue glass window.",
+        "de": "Eine 2 Meter breite Wand mit blauem Glasfenster."
+      },
+      "category_of": "Wall2m",
+      "price": 260,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wall_window_2m.png",
+      "model": {
+        "file": "models/window_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallDoor2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Door wall 2 m",
+        "de": "Türwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre wall with a 1 metre doorway.",
+        "de": "Eine 2 Meter breite Wand mit einer 1 Meter breiten Türöffnung."
+      },
+      "category_of": "Wall2m",
+      "price": 320,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wall_door_2m.png",
+      "model": {
+        "file": "models/door_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallGlass2m",
+      "base": "GlassPartition",
+      "name": {
+        "en": "Glass partition 1 m",
+        "de": "Glastrennwand 1 m"
+      },
+      "description": {
+        "en": "A 1 metre glass partition for offices and server rooms.",
+        "de": "Eine 1 Meter breite Glaswand für Büros und Serverräume."
+      },
+      "category_of": "Wall2m",
+      "price": 380,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/glass_partition_1m.png",
+      "model": {
+        "file": "models/glass_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallWindow1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Window wall 1 m",
+        "de": "Fensterwand 1 m"
+      },
+      "description": {
+        "en": "A narrow 1 metre wall with a blue glass window.",
+        "de": "Eine schmale 1 Meter breite Wand mit blauem Glasfenster."
+      },
+      "category_of": "Wall2m",
+      "price": 180,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wall_window_1m.png",
+      "model": {
+        "file": "models/window_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallDoor1m",
+      "base": "Doorway",
+      "name": {
+        "en": "Wide doorway",
+        "de": "Breite Türöffnung"
+      },
+      "description": {
+        "en": "A wide door opening for hallways and equipment areas.",
+        "de": "Eine breite Türöffnung für Flure und Gerätebereiche."
+      },
+      "category_of": "Wall2m",
+      "price": 240,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/doorway_1m.png",
+      "model": {
+        "file": "models/doorway_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWall50cm",
+      "base": "Wall50cm",
+      "name": {
+        "en": "Window divider 50 cm",
+        "de": "Fensterteiler 50 cm"
+      },
+      "description": {
+        "en": "A 50 centimetre wall divider with a glass window.",
+        "de": "Ein 50 Zentimeter breiter Wandteiler mit Glasfenster."
+      },
+      "category_of": "Wall2m",
+      "price": 140,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wall_window_50cm.png",
+      "model": {
+        "file": "models/window_wall_50cm.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWall25cm",
+      "base": "Wall25cm",
+      "name": {
+        "en": "Window divider 25 cm",
+        "de": "Fensterteiler 25 cm"
+      },
+      "description": {
+        "en": "A 25 centimetre wall divider for narrow openings.",
+        "de": "Ein 25 Zentimeter breiter Wandteiler für schmale Öffnungen."
+      },
+      "category_of": "Wall2m",
+      "price": 90,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/wall_window_25cm.png",
+      "model": {
+        "file": "models/window_wall_25cm.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPost",
+      "base": "HalfWallPost",
+      "name": {
+        "en": "Glass wall post",
+        "de": "Glaswandpfosten"
+      },
+      "description": {
+        "en": "A reinforced wall post for joining wall and glass sections.",
+        "de": "Ein verstärkter Wandpfosten zum Verbinden von Wand- und Glasabschnitten."
+      },
+      "category_of": "Wall2m",
+      "price": 110,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/glass_wall_post.png",
+      "model": {
+        "file": "models/glass_wall_post.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreGlassPartition25cm",
+      "base": "GlassPartition25cm",
+      "name": {
+        "en": "Glass partition 25 cm",
+        "de": "Glastrennwand 25 cm"
+      },
+      "description": {
+        "en": "A 25 centimetre glass partition for compact offices.",
+        "de": "Eine 25 Zentimeter breite Glastrennwand für kompakte Büros."
+      },
+      "category_of": "Wall2m",
+      "price": 180,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/glass_partition_25cm.png",
+      "model": {
+        "file": "models/glass_partition_25cm.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallPanorama2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Panorama glass wall 2 m",
+        "de": "Panorama-Glaswand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre wall with floor-to-ceiling glass.",
+        "de": "Eine 2 Meter breite Wand mit Glas vom Boden bis zur Decke."
+      },
+      "category_of": "Wall2m",
+      "price": 420,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/panorama_wall_2m.png",
+      "model": {
+        "file": "models/panorama_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallLoft2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Loft window wall 2 m",
+        "de": "Loft-Fensterwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre industrial glass wall with black steel bars.",
+        "de": "Eine 2 Meter breite Industrie-Glaswand mit schwarzen Stahlsprossen."
+      },
+      "category_of": "Wall2m",
+      "price": 460,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/loft_wall_2m.png",
+      "model": {
+        "file": "models/loft_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallLoft1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Loft window wall 1 m",
+        "de": "Loft-Fensterwand 1 m"
+      },
+      "description": {
+        "en": "A 1 metre industrial glass wall with black steel bars.",
+        "de": "Eine 1 Meter breite Industrie-Glaswand mit schwarzen Stahlsprossen."
+      },
+      "category_of": "Wall2m",
+      "price": 250,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/loft_wall_1m.png",
+      "model": {
+        "file": "models/loft_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallRibbon2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "High window wall 2 m",
+        "de": "Oberlichtwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre wall with a window strip above eye level.",
+        "de": "Eine 2 Meter breite Wand mit einem Fensterband im oberen Bereich."
+      },
+      "category_of": "Wall2m",
+      "price": 280,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/ribbon_wall_2m.png",
+      "model": {
+        "file": "models/ribbon_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallConcrete2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Concrete wall 2 m",
+        "de": "Betonwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre exposed concrete wall with formwork joints.",
+        "de": "Eine 2 Meter breite Sichtbetonwand mit Schalungsfugen."
+      },
+      "category_of": "Wall2m",
+      "price": 240,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/concrete_wall_2m.png",
+      "model": {
+        "file": "models/concrete_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallConcrete1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Concrete wall 1 m",
+        "de": "Betonwand 1 m"
+      },
+      "description": {
+        "en": "A 1 metre exposed concrete wall with formwork joints.",
+        "de": "Eine 1 Meter breite Sichtbetonwand mit Schalungsfugen."
+      },
+      "category_of": "Wall2m",
+      "price": 130,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/concrete_wall_1m.png",
+      "model": {
+        "file": "models/concrete_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallServer2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Server room wall 2 m",
+        "de": "Serverraumwand 2 m"
+      },
+      "description": {
+        "en": "A dark 2 metre panel wall with a blue light strip.",
+        "de": "Eine dunkle, 2 Meter breite Paneelwand mit blauem Lichtstreifen."
+      },
+      "category_of": "Wall2m",
+      "price": 380,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/server_wall_2m.png",
+      "model": {
+        "file": "models/server_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallServer1m",
+      "base": "Wall1m",
+      "name": {
+        "en": "Server room wall 1 m",
+        "de": "Serverraumwand 1 m"
+      },
+      "description": {
+        "en": "A dark 1 metre panel wall with a blue light strip.",
+        "de": "Eine dunkle, 1 Meter breite Paneelwand mit blauem Lichtstreifen."
+      },
+      "category_of": "Wall2m",
+      "price": 210,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/server_wall_1m.png",
+      "model": {
+        "file": "models/server_wall_1m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallVent2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Ventilation wall 2 m",
+        "de": "Lüftungswand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre wall with two ventilation grilles. Looks only, it does not cool.",
+        "de": "Eine 2 Meter breite Wand mit zwei Lüftungsgittern. Nur Optik, sie kühlt nicht."
+      },
+      "category_of": "Wall2m",
+      "price": 300,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/vent_wall_2m.png",
+      "model": {
+        "file": "models/vent_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallHazard2m",
+      "base": "Wall2m",
+      "name": {
+        "en": "Hazard wall 2 m",
+        "de": "Warnstreifenwand 2 m"
+      },
+      "description": {
+        "en": "A 2 metre steel wall with a yellow and black warning band.",
+        "de": "Eine 2 Meter breite Stahlwand mit gelb-schwarzem Warnband."
+      },
+      "category_of": "Wall2m",
+      "price": 260,
+      "refund": 0.75,
+      "unlock_level": 2,
+      "picture": "icons/hazard_wall_2m.png",
+      "model": {
+        "file": "models/hazard_wall_2m.obj",
+        "up": "z"
+      }
+    },
+    {
+      "id": "MoreWallDarkDoor1m",
+      "base": "Doorway",
+      "name": {
+        "en": "Server room doorway",
+        "de": "Serverraum-Durchgang"
+      },
+      "description": {
+        "en": "A dark doorway framed by a blue light strip.",
+        "de": "Ein dunkler Durchgang mit blauem Lichtrahmen."
+      },
+      "category_of": "Wall2m",
+      "price": 340,
+      "refund": 0.75,
+      "unlock_level": 3,
+      "picture": "icons/dark_doorway_1m.png",
+      "model": {
+        "file": "models/dark_doorway_1m.obj",
+        "up": "z"
+      }
+    }
+  ]
+}

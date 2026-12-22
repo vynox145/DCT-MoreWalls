@@ -1,0 +1,6 @@
+*.blend binary
+*.png binary
+*.zip binary
+*.obj text eol=lf
+*.mtl text eol=lf
+*.lua text eol=lf
